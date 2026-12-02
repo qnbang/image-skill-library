@@ -162,20 +162,41 @@
       "name": "qnbang-benchmark",
       "title": "국내 인스타 소재 벤치마킹",
       "category": "marketing",
-      "summary": "한국어 광고·캐러셀·릴스의 실제 사례를 비교하고 기준 소재를 고릅니다.",
+      "summary": "Meta 공식 광고 라이브러리와 Playwright로 국내 인스타 이미지·캐러셀·영상 광고의 원본·카피·구매 링크를 무료 조사하고 기준본 복제로 연결합니다.",
       "provider": "Codex 개인 스킬",
       "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
-      "source": "installed"
+      "source": "installed",
+      "example": "qnbang-benchmark 스킬로 [상품·업종]의 국내 한국어 인스타 광고를 비용 0원 범위에서 조사해줘.\n\n이미지·캐러셀·영상을 함께 확인하고, 실제 원본 URL·광고주·소재·카피·구매 링크를 연결해 정리해줘. 전체 형식으로 먼저 찾은 뒤 실제 원본 형식을 구분해줘. 실제 게재·반응과 매출·ROAS의 확인 근거를 구분하고, 수집한 범위와 확인하지 못한 내용을 표시해줘.\n\n기준본을 고르면 remix-graphic-ad-from-reference로 원본의 레이아웃·사진 배치·문구 톤을 유지하고 우리 상품과 확인된 사실만 치환해줘. 제작 도구에는 기준 광고와 우리 상품 이미지를 둘 다 첨부해줘.\n\n기존 확인 사례는 이마트 과메기 https://www.facebook.com/ads/library/?id=1473272218094805 와 샘물수산 과메기 https://www.facebook.com/ads/library/?id=1432611725035229 이며, 개별 매출·ROAS는 미확인이다. 이번 상품과 맞을 때만 참고해줘.",
+      "tags": [
+        "무료",
+        "Meta 광고 라이브러리",
+        "Playwright",
+        "국내 인스타",
+        "이미지",
+        "캐러셀",
+        "영상",
+        "경쟁사 조사",
+        "벤치마킹"
+      ]
     },
     {
       "id": "installed:remix-graphic-ad-from-reference",
       "name": "remix-graphic-ad-from-reference",
       "title": "기준 광고 리믹스",
       "category": "marketing",
-      "summary": "실제 기준 소재의 구조를 따라 상품·브랜드·확인된 문구를 치환합니다.",
+      "summary": "확보한 국내 인스타 기준 광고의 레이아웃·사진 배치·글자 위계·색·문구 톤을 유지하고 우리 상품과 확인된 사실만 치환합니다.",
       "provider": "Codex 개인 스킬",
       "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
-      "source": "installed"
+      "source": "installed",
+      "example": "remix-graphic-ad-from-reference 스킬로 첨부한 실제 기준 광고를 따라 우리 상품 소재를 만들어줘.\n\n기준 광고: [국내 인스타 원본 URL·광고주·원본 이미지]\n우리 상품: [실제 상품사진·브랜드·확인된 가격과 조건]\n\n원본의 레이아웃·사진 배치·글자 위계·색·문구 톤을 유지하고 상품과 확인된 사실만 치환해줘. 기준 광고와 우리 상품 이미지를 편집 도구에 함께 첨부해줘. 원본의 가격·후기·성과를 우리 상품의 사실로 가져오지 말고, 결과를 원본과 대조해줘. 비용이 발생하는 실행은 금액을 먼저 알려주고 승인받아줘.",
+      "tags": [
+        "기준본 복제",
+        "광고 이미지",
+        "국내 인스타",
+        "상품사진",
+        "캐러셀",
+        "리믹스"
+      ]
     },
     {
       "id": "installed:qnbang-sales",
