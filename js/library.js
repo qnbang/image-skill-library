@@ -1,3 +1,4 @@
+import {skillPreviews} from './skill-previews.js?v=1';
 const $ = (s) => document.querySelector(s);
 const STORAGE_KEY = 'qnbang-skill-library:personal:v1';
 const PAGE_SIZE = 24;
@@ -24,7 +25,7 @@ const ICONS = {
 };
 let catalog, publicCatalog, categories = [], allSkills = [], personal = { schemaVersion:1, entries:{}, customSkills:[] };
 let editingCustomId = null;
-let state = { source:'installed', view:'active', category:'all', query:'', sort:'recommended', limit:PAGE_SIZE };
+let state = { source:'all', view:'active', category:'all', query:'', sort:'recommended', limit:PAGE_SIZE };
 
 function el(tag, attrs={}, text) {
   const element = document.createElement(tag);
@@ -83,8 +84,12 @@ function validatePersonal(raw) {
   }
   return result;
 }
+const previewCache=new Map();
+function previewsFor(skill){if(!previewCache.has(skill.id))previewCache.set(skill.id,skillPreviews(skill,publicCatalog.styles));return previewCache.get(skill.id);}
+function referenceCategory(s){const tags=(s.useCases||[]).join(' ');return /카드뉴스|캐러셀|썸네일/.test(tags)?'marketing':/슬라이드|발표/.test(tags)?'documents':/(video|영상|animation|움직)/i.test(s.titleKo+' '+s.skill)?'media':'design';}
 function rebuildSkills(){
-  const references=publicCatalog.skills.map(s=>({id:'public:'+s.id,name:s.skill,title:s.titleKo,summary:s.oneLine,category:/(video|영상|animation|움직)/i.test(s.titleKo+' '+s.skill)?'media':'design',source:'public',provider:'공개 제작 스킬',requirements:s.caveat || '실행 조건과 설치 여부를 먼저 확인합니다.',url:s.skillUrl || s.sourceUrl,example:s.exampleRequestKo,galleryId:s.id,execution:s.execution,tags:[...(s.useCases||[]),...(s.moods||[])]}));
+  previewCache.clear();
+  const references=publicCatalog.skills.map(s=>({id:'public:'+s.id,name:s.skill,title:s.titleKo,summary:s.oneLine,category:referenceCategory(s),source:'public',provider:'공개 제작 스킬',requirements:s.caveat || '실행 조건과 설치 여부를 먼저 확인합니다.',url:s.skillUrl || s.sourceUrl,example:s.exampleRequestKo,galleryId:s.id,execution:s.execution,tags:[...(s.useCases||[]),...(s.moods||[])]}));
   allSkills=[...catalog.skills,...references,...personal.customSkills];
 }
 function baseSkills(){return allSkills.filter(s=>state.source==='all'||s.source===state.source);}
@@ -101,7 +106,7 @@ function filteredSkills(){
   const compare=(a,b)=>(a.title||a.name).localeCompare(b.title||b.name,'ko');
   if(state.sort==='provider')results.sort((a,b)=>a.provider.localeCompare(b.provider,'ko')||compare(a,b));
   else if(state.sort==='name')results.sort(compare);
-  else results.sort((a,b)=>categories.findIndex(c=>c.id===categoryOf(a))-categories.findIndex(c=>c.id===categoryOf(b))||compare(a,b));
+  else results.sort((a,b)=>Number(!previewsFor(b)[0].illustrative)-Number(!previewsFor(a)[0].illustrative)||Number(b.source==='public')-Number(a.source==='public')||categories.findIndex(c=>c.id===categoryOf(a))-categories.findIndex(c=>c.id===categoryOf(b))||compare(a,b));
   return results;
 }
 function renderCategories(){
@@ -109,31 +114,34 @@ function renderCategories(){
     const count=baseSkills().filter(s=>categoryOf(s)===c.id&&(state.view==='archived'?entry(s.id).archived:!entry(s.id).archived)&&(state.view!=='favorites'||entry(s.id).favorite)).length;
     const b=el('button',{type:'button',class:'category-card','data-category':c.id,'aria-pressed':state.category===c.id,'aria-label':`${c.title} ${count}개`});
     const copy=el('span',{class:'category-copy'}),title=el('span',{class:'category-title'},c.title);title.append(el('span',{class:'category-count'},count));copy.append(title,el('small',{},c.examples));b.append(icon(c.id),copy);
-    b.addEventListener('click',()=>{state.category=state.category===c.id?'all':c.id;state.limit=PAGE_SIZE;updateUrl();render();if(matchMedia('(max-width:640px)').matches)document.querySelector('.skills-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});});return b;
+    b.addEventListener('click',()=>{state.category=state.category===c.id?'all':c.id;state.limit=PAGE_SIZE;updateUrl();render();document.querySelector('.skills-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});});return b;
   }));
 }
 function card(skill){
-  const e=entry(skill.id),c=categoryOf(skill);const article=el('article',{class:'skill-card','data-skill':skill.id});
-  const top=el('div',{class:'card-top'}),label=el('span',{class:'card-category'});label.append(icon(c),el('span',{},categoryTitle(c)));top.append(label,starButton(skill));
-  article.append(top,el('h3',{},skill.title),el('p',{class:'card-summary'},skill.summary),el('p',{class:'card-name'},skill.name),el('p',{class:'card-meta'},skill.provider));
+  const e=entry(skill.id),c=categoryOf(skill),previews=previewsFor(skill),preview=previews[0];const article=el('article',{class:'skill-card','data-skill':skill.id});
+  const cover=el('button',{type:'button',class:'skill-cover','aria-label':`${skill.title} 이미지 크게 보기`});
+  cover.append(el('img',{src:preview.image,alt:preview.title,loading:'lazy',decoding:'async'}),el('span',{class:'preview-kind'},preview.illustrative?'설명용 형식 예시':'공개 이미지 예시'),el('span',{class:'preview-count'},`${previews.length}장 · 크게 보기`));
+  cover.addEventListener('click',()=>openDetail(skill.id));
+  const copy=el('div',{class:'skill-card-body'}),top=el('div',{class:'card-top'}),label=el('span',{class:'card-category'});label.append(icon(c),el('span',{},categoryTitle(c)));top.append(label,starButton(skill));
+  copy.append(top,el('h3',{},skill.title),el('p',{class:'card-summary'},skill.summary),el('p',{class:'card-name'},skill.name),el('p',{class:'card-meta'},skill.provider));
   const bottom=el('div',{class:'card-bottom'}),info=el('small',{},e.note?'메모 있음':SOURCE_LABELS[skill.source]);if(e.note)info.classList.add('note-indicator');
-  const open=el('button',{type:'button',class:'open-detail','aria-label':`${skill.title} 자세히 보기`},'열어보기');open.addEventListener('click',()=>openDetail(skill.id));bottom.append(info,open);article.append(bottom);return article;
+  const open=el('button',{type:'button',class:'open-detail','aria-label':`${skill.title} 자세히 보기`},'예시 크게 보기');open.addEventListener('click',()=>openDetail(skill.id));bottom.append(info,open);copy.append(bottom);article.append(cover,copy);return article;
 }
 function render(){
   renderCategories();const filtered=filteredSkills();
   $('#skillsGrid').replaceChildren(...filtered.slice(0,state.limit).map(card));
   const scope=state.category==='all'?'전체 분야':categoryTitle(state.category);
   const source={installed:'설치된 스킬',public:'공개 제작 스킬',custom:'직접 등록한 스킬',all:'모든 스킬'}[state.source];
-  $('#skillsHeading').textContent=state.view==='favorites'?'즐겨찾기':state.view==='archived'?'보관함':source;
+  $('#skillsHeading').textContent=state.view==='favorites'?'즐겨찾기':state.view==='archived'?'보관함':state.category==='all'?'이미지로 둘러보기':categoryTitle(state.category);
   $('#resultCount').textContent=`${scope} · ${filtered.length}개 스킬${filtered.length>state.limit?` 중 ${state.limit}개 표시`:''}`;
-  $('#inventoryNote').textContent=state.source==='installed'?`${catalog.snapshotDate} 설치 파일 기준 · 연결과 실행 조건은 스킬별로 확인하세요.`:state.source==='public'?'공개 저장소에서 수집한 제작법입니다. 설치·실행 검증 여부는 상세 설명에 표시합니다.':state.source==='custom'?'직접 기록한 스킬입니다. 현재 브라우저에 저장되며 실제 설치는 별도입니다.':'';
+  $('#inventoryNote').textContent=state.source==='installed'?`${catalog.snapshotDate} 설치 파일 기준 · 연결과 실행 조건은 스킬별로 확인하세요.`:state.source==='public'?'공개 저장소에서 수집한 제작법입니다. 설치·실행 검증 여부는 상세 설명에 표시합니다.':state.source==='custom'?'직접 기록한 스킬입니다. 현재 브라우저에 저장되며 실제 설치는 별도입니다.':'공개 이미지 예시와 스킬을 설명하는 형식 예시를 함께 봅니다. 이미지를 누르면 크게 넘겨볼 수 있습니다.';
   const empty=$('#emptyState');empty.hidden=filtered.length>0;
   empty.replaceChildren(el('h3',{},state.view==='favorites'?'즐겨찾기한 스킬이 없습니다.':state.view==='archived'?'보관한 스킬이 없습니다.':'조건에 맞는 스킬이 없습니다.'),el('p',{},state.view==='favorites'?'스킬 카드의 별을 누르면 여기에 모입니다.':'검색어나 분야·출처를 바꿔보세요.'));
   $('#loadMore').hidden=filtered.length<=state.limit;$('#loadMore').textContent=`스킬 더 보기 (${Math.min(PAGE_SIZE,Math.max(0,filtered.length-state.limit))}개)`;
   $('#favoriteCount').textContent=baseSkills().filter(s=>entry(s.id).favorite&&!entry(s.id).archived).length;
   $('#archiveCount').textContent=baseSkills().filter(s=>entry(s.id).archived).length;
   document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===state.view));
-  $('#clearFilters').hidden=state.category==='all'&&!state.query&&state.view==='active'&&state.source==='installed';
+  $('#clearFilters').hidden=state.category==='all'&&!state.query&&state.view==='active'&&state.source==='all';
   $('#allCategories').setAttribute('aria-pressed',state.category==='all');
 }
 function galleryLink(skill){
@@ -141,11 +149,33 @@ function galleryLink(skill){
   if(style)return 'image-skills.html#'+encodeURIComponent(style.id);
   return null;
 }
+function previewCarousel(skill,onChange){
+  const previews=previewsFor(skill),section=el('section',{class:'preview-carousel','aria-label':'스킬 이미지 예시'}),stage=el('div',{class:'preview-stage',tabindex:0,'aria-label':'이미지 예시 · 좌우 방향키로 넘기기'}),image=el('img',{alt:'',decoding:'async'});
+  const caption=el('div',{class:'preview-caption'}),title=el('strong'),kind=el('span'),credit=el('span'),source=el('a',{target:'_blank',rel:'noopener noreferrer'},'원본·출처 보기');caption.append(title,kind,credit,source);
+  const controls=el('div',{class:'preview-controls'}),prev=el('button',{type:'button',class:'button',id:'previousPreview'},'이전 예시'),next=el('button',{type:'button',class:'button',id:'nextPreview'},'다음 예시'),count=el('span',{class:'preview-position',id:'previewPosition',role:'status','aria-live':'polite'}),thumbs=el('div',{class:'preview-thumbnails',role:'group','aria-label':'예시 선택'});
+  stage.append(image);controls.append(prev,count,next);section.append(stage,caption,controls,thumbs);
+  let index=0;
+  const show=(value)=>{
+    index=(value+previews.length)%previews.length;const p=previews[index];stage.classList.toggle('is-illustrative',!!p.illustrative);image.src=p.image;image.alt=p.title;title.textContent=p.title;kind.textContent=p.kind;credit.textContent=p.credit||'';
+    const url=safeUrl(p.sourceUrl);source.hidden=!url;if(url)source.href=url;else source.removeAttribute('href');
+    count.textContent=`${index+1} / ${previews.length}`;prev.disabled=next.disabled=previews.length<2;
+    thumbs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+    onChange?.(p);
+  };
+  previews.forEach((p,i)=>{const b=el('button',{type:'button',class:'preview-thumbnail','aria-label':`${i+1}번째 예시: ${p.title}`,'aria-pressed':i===0});b.append(el('img',{src:p.image,alt:'',loading:'lazy'}));b.addEventListener('click',()=>show(i));thumbs.append(b);});
+  prev.addEventListener('click',()=>show(index-1));next.addEventListener('click',()=>show(index+1));
+  $('#skillDialog').onkeydown=(event)=>{if(event.target.matches('input,textarea,select')||event.target.isContentEditable)return;if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();show(index+(event.key==='ArrowLeft'?-1:1));}};
+  let start=null;stage.addEventListener('touchstart',event=>{const t=event.touches[0];start=event.touches.length===1?{x:t.clientX,y:t.clientY}:null;},{passive:true});
+  stage.addEventListener('touchend',event=>{if(!start)return;const t=event.changedTouches[0],dx=t.clientX-start.x,dy=t.clientY-start.y;start=null;if(Math.abs(dx)>64&&Math.abs(dx)>Math.abs(dy)*1.7)show(index+(dx<0?1:-1));},{passive:true});stage.addEventListener('touchcancel',()=>start=null,{passive:true});
+  show(0);return section;
+}
 function openDetail(id){
   const skill=allSkills.find(s=>s.id===id);if(!skill)return;
   const e=entry(id),category=categoryOf(skill),body=$('#detailBody');body.replaceChildren();
   $('#detailCategory').textContent=categoryTitle(category);
-  body.append(el('h2',{id:'detailTitle',class:'detail-title'},skill.title),el('p',{class:'detail-name'},skill.name),el('p',{class:'detail-summary'},skill.summary));
+  body.append(el('h2',{id:'detailTitle',class:'detail-title'},skill.title));
+  let activePreview=previewsFor(skill)[0],requestField=null;
+  body.append(previewCarousel(skill,p=>{activePreview=p;if(requestField)requestField.value=p.prompt||skill.example||requestField.dataset.defaultPrompt;}),el('p',{class:'detail-name'},skill.name),el('p',{class:'detail-summary'},skill.summary));
   const facts=el('dl',{class:'detail-facts'});
   for(const [title,value] of [['상태',SOURCE_LABELS[skill.source]],['제공·도구',skill.provider],['실행 조건',skill.requirements]])facts.append(el('dt',{},title),el('dd',{},value));
   body.append(facts);
@@ -156,6 +186,7 @@ function openDetail(id){
   const promptSection=el('section',{class:'detail-section'});promptSection.append(el('h3',{},'이렇게 요청해보세요'));
   const prompt=el('textarea',{class:'prompt-text',rows:5,readonly:'','aria-label':'복사할 제작 요청문'});
   prompt.value=skill.example || `${skill.name||skill.title} 스킬을 사용해서 ${skill.title} 작업을 도와줘.\n\n작업 내용: [하고 싶은 일]\n참고 자료: [파일·링크·원문]\n원하는 결과: [형식·분량·조건]\n\n현재 도구와 실행 조건을 확인해줘. 비용이 드는 작업은 금액을 먼저 알려주고 승인받아줘.`;
+  prompt.dataset.defaultPrompt=prompt.value;requestField=prompt;if(activePreview.prompt)prompt.value=activePreview.prompt;
   const copy=el('button',{type:'button',class:'button'},'요청문 복사'),copyStatus=el('p',{class:'note-status',role:'status'});
   copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(prompt.value);copyStatus.textContent='복사했습니다. Codex에 붙여넣어 요청하세요.';}catch{prompt.focus();prompt.select();copyStatus.textContent='자동 복사가 안 됩니다. 선택된 요청문을 직접 복사하세요.';}});
   promptSection.append(prompt,el('div',{class:'detail-actions'}),copyStatus);promptSection.querySelector('.detail-actions').append(copy);body.append(promptSection);
@@ -180,7 +211,7 @@ function openCustom(skill=null){
   form.elements.url.setCustomValidity('');$('#customDialog').showModal();
 }
 function updateUrl(){
-  const url=new URL(location.href);for(const [k,v,defaultValue] of [['category',state.category,'all'],['source',state.source,'installed'],['view',state.view,'active'],['q',state.query,'']]){if(v!==defaultValue)url.searchParams.set(k,v);else url.searchParams.delete(k);}
+  const url=new URL(location.href);for(const [k,v,defaultValue] of [['category',state.category,'all'],['source',state.source,'all'],['view',state.view,'active'],['q',state.query,'']]){if(v!==defaultValue)url.searchParams.set(k,v);else url.searchParams.delete(k);}
   history.replaceState(null,'',url);
 }
 function applyUrl(){
@@ -196,7 +227,7 @@ function wire(){
   $('#sortOrder').addEventListener('change',e=>{state.sort=e.target.value;render();});
   document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{state.view=b.dataset.view;state.limit=PAGE_SIZE;updateUrl();render();}));
   $('#allCategories').addEventListener('click',()=>{state.category='all';state.limit=PAGE_SIZE;updateUrl();render();});
-  $('#clearFilters').addEventListener('click',()=>{state={source:'installed',view:'active',category:'all',query:'',sort:'recommended',limit:PAGE_SIZE};$('#skillSearch').value='';$('#sourceFilter').value='installed';$('#sortOrder').value='recommended';updateUrl();render();});
+  $('#clearFilters').addEventListener('click',()=>{state={source:'all',view:'active',category:'all',query:'',sort:'recommended',limit:PAGE_SIZE};$('#skillSearch').value='';$('#sourceFilter').value='all';$('#sortOrder').value='recommended';updateUrl();render();});
   $('#loadMore').addEventListener('click',()=>{state.limit+=PAGE_SIZE;render();});
   document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.close).close()));
   document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));

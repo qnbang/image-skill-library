@@ -3,26 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>스킬 라이브러리 · 할 일로 찾는 내 스킬</title>
+  <title>스킬 라이브러리 · 분야별 이미지 갤러리</title>
   <meta name="description" content="마케팅, 디자인, 문서, 자동화, 개발까지. 설치된 스킬을 분야별로 찾고 즐겨찾기와 메모로 정리하는 라이브러리.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='10' height='10' rx='2' fill='%234545da'/%3E%3Crect x='18' y='4' width='10' height='10' rx='2' fill='%23141414'/%3E%3Crect x='4' y='18' width='10' height='10' rx='2' fill='%23141414'/%3E%3Crect x='18' y='18' width='10' height='10' rx='2' fill='%23141414'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="css/style.css?v=2">
-  <link rel="stylesheet" href="css/library.css?v=1">
+  <link rel="stylesheet" href="css/library.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#libraryMain">본문으로 건너뛰기</a>
-  <header class="site-header"><div class="nav"><a href="./" class="nav-logo">스킬 라이브러리</a><nav class="nav-links" aria-label="주 메뉴"><a href="./" class="nav-link active" aria-current="page">설치 스킬</a><a href="image-skills.html" class="nav-link">이미지 예시</a></nav></div></header>
+  <header class="site-header"><div class="nav"><a href="./" class="nav-logo">스킬 라이브러리</a><nav class="nav-links" aria-label="주 메뉴"><a href="./" class="nav-link active" aria-current="page">분야별 갤러리</a><a href="image-skills.html" class="nav-link">이미지 스타일 모음</a></nav></div></header>
   <main id="libraryMain" class="library-main">
     <section class="library-intro">
-      <div><h1>내 스킬, 한눈에.</h1><p>이름을 외울 필요 없이, 하고 싶은 일로 찾아보세요.</p></div>
+      <div><h1>분야를 고르고, 이미지로 보세요.</h1><p>스킬별 예시를 크게 살펴보고, 마음에 드는 방식으로 작업을 맡겨보세요.</p></div>
       <a class="gallery-shortcut" href="image-skills.html"><span class="gallery-mosaic" aria-hidden="true"><img src="assets/image-skills/baoyu-cover-image-watercolor.webp" alt=""><img src="assets/image-skills/baoyu-infographic-origami.webp" alt=""></span><span><strong>이미지는 예시로 고르기</strong><small>112개 예시 · 크게 보고 넘겨보기</small></span></a>
     </section>
     <section class="category-section" aria-labelledby="categoryHeading"><div class="section-line"><h2 id="categoryHeading">분야로 찾기</h2><button class="text-button" id="allCategories" type="button">분야 전체</button></div><div id="categoryGrid" class="category-grid"></div></section>
     <section class="skills-section" aria-labelledby="skillsHeading">
-      <div class="section-line skills-heading"><h2 id="skillsHeading">설치된 스킬</h2><div class="tools"><button class="button" id="addSkill" type="button">스킬 등록</button><button class="button" id="openSettings" type="button">내 정리 관리</button></div></div>
-      <div class="search-row"><label class="search-field" for="skillSearch"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">스킬 검색</span><input id="skillSearch" type="search" placeholder="무엇을 하고 싶으세요? 광고, 카드뉴스, 자동화…" autocomplete="off"></label><label class="source-label"><span class="sr-only">스킬 출처</span><select id="sourceFilter"><option value="installed">설치된 스킬</option><option value="public">공개 제작 스킬</option><option value="custom">직접 등록</option><option value="all">모두 보기</option></select></label></div>
-      <div class="filter-row"><div class="view-tabs" role="group" aria-label="정리 상태"><button type="button" data-view="active" aria-pressed="true">전체</button><button type="button" data-view="favorites" aria-pressed="false">즐겨찾기 <span id="favoriteCount">0</span></button><button type="button" data-view="archived" aria-pressed="false">보관함 <span id="archiveCount">0</span></button></div><label class="sort-label"><span class="sr-only">정렬</span><select id="sortOrder"><option value="recommended">분야 순</option><option value="name">이름 순</option><option value="provider">제공 도구 순</option></select></label></div>
+      <div class="section-line skills-heading"><h2 id="skillsHeading">이미지로 둘러보기</h2><div class="tools"><button class="button" id="addSkill" type="button">스킬 등록</button><button class="button" id="openSettings" type="button">내 정리 관리</button></div></div>
+      <div class="search-row"><label class="search-field" for="skillSearch"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">스킬 검색</span><input id="skillSearch" type="search" placeholder="무엇을 하고 싶으세요? 광고, 카드뉴스, 자동화…" autocomplete="off"></label><label class="source-label"><span class="sr-only">스킬 출처</span><select id="sourceFilter"><option value="all">모든 스킬</option><option value="installed">설치된 스킬</option><option value="public">공개 제작 스킬</option><option value="custom">직접 등록</option></select></label></div>
+      <div class="filter-row"><div class="view-tabs" role="group" aria-label="정리 상태"><button type="button" data-view="active" aria-pressed="true">전체</button><button type="button" data-view="favorites" aria-pressed="false">즐겨찾기 <span id="favoriteCount">0</span></button><button type="button" data-view="archived" aria-pressed="false">보관함 <span id="archiveCount">0</span></button></div><label class="sort-label"><span class="sr-only">정렬</span><select id="sortOrder"><option value="recommended">이미지 우선</option><option value="name">이름 순</option><option value="provider">제공 도구 순</option></select></label></div>
       <div class="result-line"><p id="resultCount" role="status" aria-live="polite">스킬을 불러오는 중입니다.</p><button type="button" id="clearFilters" class="text-button" hidden>조건 초기화</button></div>
       <p id="inventoryNote" class="inventory-note"></p>
       <div id="skillsGrid" class="skills-grid"></div><div id="emptyState" class="empty-state" hidden></div><button type="button" id="loadMore" class="button load-more" hidden>더 보기</button>
@@ -35,6 +35,6 @@
   <dialog id="skillDialog" class="library-dialog" aria-labelledby="detailTitle"><div class="dialog-bar"><p id="detailCategory"></p><button class="button compact" type="button" data-close="skillDialog">닫기</button></div><div id="detailBody"></div></dialog>
   <dialog id="customDialog" class="library-dialog" aria-labelledby="customTitle"><div class="dialog-bar"><h2 id="customTitle">스킬 등록</h2><button class="button compact" type="button" data-close="customDialog">닫기</button></div><p class="muted">목록에 추가할 스킬을 기록해두세요. 실제 Codex 설치는 별도로 요청할 수 있어요.</p><form id="customForm" class="stack-form"><label>스킬 이름<input name="title" required maxlength="100" placeholder="예: 블로그 글쓰기"></label><label>분야<select name="category" id="customCategory"></select></label><label>무엇을 할 수 있나요?<textarea name="summary" required maxlength="1000" rows="3"></textarea></label><label>스킬 ID·호출 이름 <span class="optional">선택</span><input name="name" maxlength="160" placeholder="예: blog-writer"></label><label>원본 링크 <span class="optional">선택 · https://</span><input name="url" type="url" maxlength="2000" placeholder="https://github.com/…"></label><p class="muted">등록한 내용은 현재 브라우저에 저장됩니다.</p><button class="button primary" type="submit">내 목록에 등록</button></form></dialog>
   <dialog id="settingsDialog" class="library-dialog" aria-labelledby="settingsTitle"><div class="dialog-bar"><h2 id="settingsTitle">내 정리 관리</h2><button class="button compact" type="button" data-close="settingsDialog">닫기</button></div><p class="muted">즐겨찾기·메모·분류 변경·보관 상태·직접 등록을 파일로 옮길 수 있습니다. 실제 스킬 설치·삭제에는 영향을 주지 않습니다.</p><div class="settings-actions"><button id="exportData" class="button primary" type="button">내 정리 내보내기</button><label class="button import-label" for="importData">정리 파일 가져오기</label><input type="file" id="importData" accept="application/json,.json" class="sr-only"></div><p class="muted">가져오면 현재 정리에 합칩니다. 같은 스킬의 기록은 가져온 파일의 내용으로 바뀝니다.</p><p id="settingsStatus" role="status"></p></dialog>
-  <script type="module" src="js/library.js?v=1"></script>
+  <script type="module" src="js/library.js?v=2"></script>
 </body>
 </html>
