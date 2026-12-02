@@ -1,0 +1,3938 @@
+{
+  "title": "이미지 제작 라이브러리",
+  "updatedAt": "2026-12-01",
+  "scope": "공개 스킬 원문·출력·스타일 견본·편집 화면을 출처와 함께 정리한 카탈로그. 자체 생성 품질 비교와 외부 스킬 일괄 설치는 하지 않았습니다.",
+  "skills": [
+    {
+      "id": "baoyu-infographic",
+      "skill": "baoyu-infographic",
+      "titleKo": "한 장으로 설명하는 인포그래픽",
+      "oneLine": "내용에 맞는 정보 구조와 화풍을 골라 한 장의 설명 그림으로 정리합니다.",
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "moods": [
+        "클레이 3D",
+        "손그림",
+        "설계도",
+        "종이공예",
+        "팝아트"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/JimLiu/baoyu-skills",
+      "skillUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-infographic/SKILL.md",
+      "galleryUrl": "https://github.com/JimLiu/baoyu-skills#baoyu-infographic",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/claymation.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/technical-schematic.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/origami.webp"
+      ],
+      "exampleRequestKo": "baoyu-infographic으로 ‘처음 만난 고객의 니즈를 찾는 5단계’를 한국어 인포그래픽으로 만들어줘. 종이공예 느낌, 세로 3:4, 단계별 설명은 한 문장씩. 코덱스 기본 imagegen을 쓰고 적용 가능한지 확인한 뒤 진행해줘.",
+      "caveat": "21개 레이아웃과 22개 화풍을 문서에서 확인했습니다. 저장소의 레이아웃 예시는 구버전 이름이며, 한국어 정확성과 결과 품질은 생성 검수가 필요합니다. 설치·실행 테스트는 하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "baoyu-xhs-images",
+      "skill": "baoyu-xhs-images",
+      "titleKo": "연속으로 넘기는 카드뉴스",
+      "oneLine": "긴 내용을 1~10장의 이미지 카드로 나누고 시리즈의 분위기를 이어갑니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "moods": [
+        "귀여운",
+        "대담한",
+        "미니멀",
+        "레트로",
+        "노트 필기"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/JimLiu/baoyu-skills",
+      "skillUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/SKILL.md",
+      "galleryUrl": "https://github.com/JimLiu/baoyu-skills#baoyu-xhs-images",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/bold.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/minimal.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/notion.webp"
+      ],
+      "exampleRequestKo": "baoyu-xhs-images로 ‘잘 파는 사람의 질문법’을 한국어 카드뉴스 6장으로 만들어줘. notion 느낌과 따뜻한 팔레트로, 한 장에 핵심 하나씩. 코덱스 기본 imagegen을 쓰고 적용 가능한지 확인한 뒤 진행해줘.",
+      "caveat": "12가지 화풍·8가지 레이아웃·3가지 팔레트와 첫 카드 참조 절차를 실제 스킬에서 확인했습니다. 샤오홍슈용 구성에서 출발한 스킬이므로 한국어 플랫폼에 맞게 비율과 문구를 지정하는 편이 좋습니다. 설치·실행 테스트는 하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "baoyu-comic",
+      "skill": "baoyu-comic",
+      "titleKo": "캐릭터가 이어지는 설명 만화",
+      "oneLine": "이야기와 지식을 캐릭터 시트, 컷 구성, 여러 페이지의 만화로 펼칩니다.",
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "moods": [
+        "만화풍",
+        "따뜻한",
+        "시네마틱",
+        "수묵화",
+        "극적인"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/JimLiu/baoyu-skills",
+      "skillUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-comic/SKILL.md",
+      "galleryUrl": "https://github.com/JimLiu/baoyu-skills#baoyu-comic",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/webtoon.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/cinematic.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/standard.webp"
+      ],
+      "exampleRequestKo": "baoyu-comic으로 ‘가격만 묻던 고객이 진짜 고민을 털어놓는 과정’을 한국어 웹툰 3페이지로 만들어줘. 따뜻한 만화풍으로, 캐릭터 시트를 먼저 만들고 같은 인물을 참조해줘. 코덱스 기본 imagegen으로 적용 가능한지 확인한 뒤 진행해줘.",
+      "caveat": "캐릭터 시트와 페이지별 참조 절차를 확인했습니다. 동일 인물 유지와 한국어 말풍선의 정확성을 보장하지는 않으며 페이지별 검수가 필요합니다. 설치·실행 테스트는 하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "baoyu-cover-image",
+      "skill": "baoyu-cover-image",
+      "titleKo": "분위기가 강한 표지와 썸네일",
+      "oneLine": "구도, 색, 표현 기법, 문구, 분위기를 나눠 정해 표지 이미지를 만듭니다.",
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "moods": [
+        "잡지 광고",
+        "미니멀",
+        "어두운",
+        "레트로",
+        "수채화"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/JimLiu/baoyu-skills",
+      "skillUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md",
+      "galleryUrl": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/bold-editorial.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/dark-atmospheric.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/minimal.webp"
+      ],
+      "exampleRequestKo": "baoyu-cover-image로 ‘잘 파는 사람은 질문부터 다르다’ 썸네일을 만들어줘. 대담한 잡지 광고 느낌, 16:9, 제목만 넣고 강한 색 두 개로 구성해줘. 코덱스 기본 imagegen으로 적용 가능한지 확인한 뒤 진행해줘.",
+      "caveat": "5개 디자인 축, 11개 팔레트, 7개 표현 기법을 확인했습니다. 미리보기는 저장소에 공개된 스타일 참고 이미지이며 현재 프롬프트로 재현을 검증한 결과는 아닙니다. 설치·실행 테스트는 하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "baoyu-article-illustrator",
+      "skill": "baoyu-article-illustrator",
+      "titleKo": "글의 흐름에 맞는 삽화",
+      "oneLine": "글을 읽고 그림이 필요한 위치와 표현 방식을 골라 관련 삽화를 만듭니다.",
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "moods": [
+        "미니멀",
+        "에디토리얼",
+        "따뜻한",
+        "수채화",
+        "설계도"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/JimLiu/baoyu-skills",
+      "skillUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md",
+      "galleryUrl": "https://github.com/JimLiu/baoyu-skills#baoyu-article-illustrator",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/editorial.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/watercolor.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/notion.webp"
+      ],
+      "exampleRequestKo": "baoyu-article-illustrator로 이 영업 교육 원고를 읽고, 이해를 돕는 위치에 삽화 3개를 만들어줘. 한국어, 따뜻한 에디토리얼 느낌으로 장면·비교도·흐름도를 내용에 맞게 골라줘. 코덱스 기본 imagegen으로 적용 가능한지 확인한 뒤 진행해줘.",
+      "caveat": "글 구조 분석과 그림 위치 선정, 유형·화풍·팔레트 조합을 실제 스킬에서 확인했습니다. 생성한 도식의 사실관계와 한국어 표기는 별도로 검수해야 합니다. 설치·실행 테스트는 하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "brandkit",
+      "skill": "brandkit",
+      "titleKo": "브랜드 전체를 보여주는 비주얼 보드",
+      "oneLine": "로고 방향, 색, 타이포, 패키지와 디지털 적용 이미지를 한 보드로 탐색합니다.",
+      "useCases": [
+        "브랜드 보드",
+        "로고 방향",
+        "제안서",
+        "브랜드 목업"
+      ],
+      "moods": [
+        "미니멀",
+        "럭셔리",
+        "에디토리얼",
+        "시네마틱"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/Leonxlnx/imagegen-skills",
+      "skillUrl": "https://github.com/Leonxlnx/imagegen-skills/blob/main/skills/brandkit/SKILL.md",
+      "galleryUrl": "https://github.com/Leonxlnx/imagegen-skills",
+      "exampleRequestKo": "brandkit으로 내 브랜드의 로고 방향·팔레트·타이포·패키지 적용 모습을 담은 비주얼 보드를 만들어줘. 코덱스 기본 이미지 도구를 사용해줘.",
+      "caveat": "보드 한 장의 이미지가 기본 결과이며 로고 벡터나 편집 가능한 가이드 파일을 보장하지 않습니다. 공개 완성 예시는 확인하지 못했습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "openai-editorial-cover",
+      "skill": "openai-editorial-cover",
+      "titleKo": "사진과 빛으로 만드는 에디토리얼 표지",
+      "oneLine": "굴절광, 유기적 형태, 실물 접사와 강한 타이포 등 9가지 방향으로 표지를 만듭니다.",
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "moods": [
+        "몽환적인",
+        "미니멀",
+        "사진",
+        "에디토리얼",
+        "광학"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/Niall-Young/openai-cover-skill",
+      "skillUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/openai-editorial-cover/SKILL.md",
+      "galleryUrl": "https://github.com/Niall-Young/openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 한국어 기사 표지를 만들어줘. S1 cool-optical, 글자 없는 순수 이미지, 가로 16:9. 코덱스 기본 이미지 도구를 사용해줘.",
+      "caveat": "OpenAI 공식 스킬이 아닌 커뮤니티 프로젝트입니다. 이미지 내 글자·로고·UI의 세부 보존은 생성 후 검수가 필요합니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "epic-infographics",
+      "skill": "epic-infographics",
+      "titleKo": "정보가 그림이 되는 인포그래픽",
+      "oneLine": "도감, 청사진, 국립공원 포스터처럼 데이터와 장면을 함께 설계하고 PNG로 렌더링합니다.",
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "moods": [
+        "도감",
+        "설계도",
+        "레트로",
+        "에디토리얼",
+        "어두운"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/OrRon/EpicInfographics",
+      "skillUrl": "https://github.com/OrRon/EpicInfographics/blob/main/skills/epic-infographics/SKILL.md",
+      "galleryUrl": "https://github.com/OrRon/EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 데이터를 도감 느낌의 한국어 인포그래픽으로 만들어줘. PNG와 편집 가능한 HTML을 남겨줘.",
+      "caveat": "외부 이미지 API 대신 HTML/CSS를 브라우저로 렌더링합니다. Node·Playwright·Chromium이 필요하고 영상 출력은 ffmpeg가 필요합니다. 갤러리의 수치는 예시용일 수 있습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "canvas-design",
+      "skill": "canvas-design",
+      "titleKo": "여백과 타이포로 설계하는 포스터",
+      "oneLine": "구도, 기하학, 패턴, 서체를 설계해 포스터와 편집 그래픽을 PNG/PDF로 제작합니다.",
+      "useCases": [
+        "포스터",
+        "편집 디자인",
+        "전시 그래픽",
+        "인쇄물"
+      ],
+      "moods": [
+        "미니멀",
+        "기하학",
+        "대담한",
+        "에디토리얼"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/anthropics/skills",
+      "skillUrl": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+      "galleryUrl": "https://github.com/anthropics/skills",
+      "exampleRequestKo": "canvas-design의 디자인 지침을 코덱스에서 적용해 전시 포스터를 만들어줘. 미니멀한 기하학과 한국어 타이포 중심으로 PNG/PDF를 남겨줘.",
+      "caveat": "Anthropic 공식 지침입니다. 코드 기반이어서 Codex에 적용 가능한 구조로 판단했으나 폰트·경로 조정과 실행 확인이 필요합니다. 실제 공개 완성 예시는 확인하지 못했습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "algorithmic-art",
+      "skill": "algorithmic-art",
+      "titleKo": "직접 조절하는 생성 예술",
+      "oneLine": "입자와 흐름장, 유기적 패턴을 만들고 색·밀도·시드를 바꾸며 작품을 탐색합니다.",
+      "useCases": [
+        "추상 이미지",
+        "패턴",
+        "생성 예술",
+        "인터랙티브 작품"
+      ],
+      "moods": [
+        "유기적인",
+        "추상",
+        "기하학",
+        "몽환적인"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/anthropics/skills",
+      "skillUrl": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
+      "galleryUrl": "https://github.com/anthropics/skills",
+      "exampleRequestKo": "algorithmic-art 지침으로 입자가 흐르는 추상 작품을 p5.js로 만들어줘. 색·밀도·시드를 조절하고 PNG로 저장할 수 있게 해줘.",
+      "caveat": "Anthropic 공식 p5.js 기반 지침입니다. 이미지 생성 API는 필요하지 않지만 Codex 실행 검증은 하지 않았습니다. 기본 템플릿은 CDN·웹폰트를 사용합니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "codex-image",
+      "skill": "codex-image",
+      "titleKo": "자료를 조사해서 만드는 설명 이미지",
+      "oneLine": "URL, 글, 파일이나 저장소를 읽고 인포그래픽·소셜 이미지·블로그 표지로 정리합니다.",
+      "useCases": [
+        "기술 설명",
+        "인포그래픽",
+        "블로그 표지",
+        "소셜 이미지"
+      ],
+      "moods": [
+        "에디토리얼",
+        "설계도",
+        "리소 인쇄",
+        "시네마틱"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/philipbankier/codex-image-skill",
+      "skillUrl": "https://github.com/philipbankier/codex-image-skill/blob/main/.agents/skills/codex-image/SKILL.md",
+      "galleryUrl": "https://github.com/philipbankier/codex-image-skill",
+      "exampleRequestKo": "codex-image로 이 자료를 조사해 한국어 인포그래픽·소셜 티저·블로그 커버 3종을 만들어줘. 코덱스 기본 이미지 도구를 사용해줘.",
+      "caveat": "기본 이미지 도구만 사용하는 지침을 확인했습니다. 공개 생성 결과물은 저장소에 포함하지 않아 시각 품질은 직접 확인하지 못했습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "codex-image-prompting",
+      "skill": "codex-image-prompting",
+      "titleKo": "아이디어를 구체적인 이미지 지시로",
+      "oneLine": "흐릿한 아이디어를 구도·소재·문구·스타일로 나누고 기본 이미지 도구로 생성·수정합니다.",
+      "useCases": [
+        "포스터",
+        "썸네일",
+        "제품 연출",
+        "대표 이미지"
+      ],
+      "moods": [
+        "사진",
+        "에디토리얼",
+        "미니멀"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/pimenov/codex-image-prompting-skill",
+      "skillUrl": "https://github.com/pimenov/codex-image-prompting-skill/blob/main/skills/codex-image-prompting/SKILL.md",
+      "galleryUrl": "https://github.com/pimenov/codex-image-prompting-skill",
+      "exampleRequestKo": "codex-image-prompting으로 이 아이디어를 구도와 조명까지 구체화한 뒤 코덱스 기본 이미지 도구로 만들어줘.",
+      "caveat": "프롬프트와 수정 절차를 정리하는 스킬입니다. 기본 이미지 생성 대비 품질 개선을 직접 비교한 근거는 없습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "gpt-image",
+      "skill": "gpt-image",
+      "titleKo": "예시가 풍부한 이미지 제작 레퍼런스",
+      "oneLine": "포스터, 브랜드, 제품, 인포그래픽과 애니메이션의 다양한 예시·프롬프트를 탐색합니다.",
+      "useCases": [
+        "스타일 참고",
+        "포스터",
+        "브랜드 보드",
+        "제품 연출",
+        "애니메이션"
+      ],
+      "moods": [
+        "다양한",
+        "에디토리얼",
+        "시네마틱"
+      ],
+      "execution": "api",
+      "sourceUrl": "https://github.com/wuyoscar/GPT-Image2-Skill",
+      "skillUrl": "https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/skills/gpt-image/SKILL.md",
+      "galleryUrl": "https://github.com/wuyoscar/GPT-Image2-Skill",
+      "exampleRequestKo": "GPT-Image2-Skill 갤러리에서 이 주제에 맞는 참고 방향을 찾아줘. 지금은 API를 호출하지 말고 코덱스 기본 이미지 도구로 적용할 프롬프트를 정리해줘.",
+      "caveat": "기본 실행은 CLI와 별도 OPENAI_API_KEY를 사용하는 유료 API 경로입니다. 코덱스 기본 도구만 쓸 때는 예시·프롬프트 참고용으로 활용합니다. 일부 갤러리는 커뮤니티 참고작입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 생성 비교 미실시"
+    },
+    {
+      "id": "baoyu-slide-deck",
+      "skill": "baoyu-slide-deck",
+      "titleKo": "읽으며 넘기는 이미지 슬라이드",
+      "oneLine": "원고를 읽기 좋은 슬라이드로 나누고 각 장을 이미지로 제작합니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "슬라이드",
+        "교육 자료",
+        "보고 자료"
+      ],
+      "moods": [
+        "설계도",
+        "칠판",
+        "에디토리얼",
+        "픽셀아트",
+        "수채화"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/JimLiu/baoyu-skills",
+      "skillUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-slide-deck/SKILL.md",
+      "galleryUrl": "https://github.com/JimLiu/baoyu-skills#baoyu-slide-deck",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/slide-deck-styles/bold-editorial.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/slide-deck-styles/chalkboard.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/slide-deck-styles/blueprint.webp"
+      ],
+      "previewKind": "output-example",
+      "exampleRequestKo": "baoyu-slide-deck으로 ‘질문을 바꾸면 영업이 달라지는 이유’를 한국어 8장으로 만들어줘. bold-editorial 느낌으로, 읽으며 넘기는 카드뉴스에 맞춰 코덱스 기본 imagegen을 사용해줘.",
+      "caveat": "Codex 기본 imagegen 우선 사용을 실제 스킬에서 확인했습니다. PPTX·PDF 묶기는 Bun 또는 npx가 필요하고, 결과는 이미지 중심이어서 개별 문구를 바로 편집하기 어렵습니다. 설치·실행 미검증.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "xhae-card-designer",
+      "skill": "card-designer",
+      "titleKo": "한국어 브랜드 카드 디자이너",
+      "oneLine": "브랜드의 말투와 시각 규칙을 쌓으며 HTML 카드뉴스 시리즈를 제작합니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "브랜드 콘텐츠",
+        "인스타그램 캐러셀",
+        "지식 요약"
+      ],
+      "moods": [
+        "브랜드 일관성",
+        "미니멀",
+        "한국어 중심",
+        "대담한 그래픽"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/xhae123/card-designer",
+      "skillUrl": "https://github.com/xhae123/card-designer/blob/main/SKILL.md",
+      "galleryUrl": "https://github.com/xhae123/card-designer",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/xhae123/card-designer/main/docs/hero.png"
+      ],
+      "previewKind": "showcase-board",
+      "exampleRequestKo": "card-designer로 판매왕신종호의 ‘고객의 진짜 고민을 찾는 질문 5개’ 카드뉴스 6장을 만들어줘. 한국어 가독성을 우선하고, 브랜드 색과 반복할 시각 규칙을 함께 정해줘.",
+      "caveat": "Puppeteer·Node.js 로컬 렌더링과 HTML 검수 절차를 확인했습니다. 공개 이미지는 저장소의 브랜드·캐러셀 쇼케이스 보드입니다. 브랜드 온보딩이 길 수 있으며 설치·실행은 검증하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "tjdgus-cardnews-maker",
+      "skill": "cardnews_maker",
+      "titleKo": "한국어 정사각형 카드뉴스 메이커",
+      "oneLine": "주제나 기사·초안을 800×800 한국어 정보 카드 이미지로 정리합니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "기사 요약",
+        "보고서 요약",
+        "교육 자료"
+      ],
+      "moods": [
+        "정돈된",
+        "정보 중심",
+        "한국어 중심",
+        "주제별 색상"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/tjdgus4560/cardnews-maker-skill",
+      "skillUrl": "https://github.com/tjdgus4560/cardnews-maker-skill/blob/main/skill/SKILL.md",
+      "galleryUrl": "https://github.com/tjdgus4560/cardnews-maker-skill",
+      "previewUrls": [],
+      "previewKind": "none",
+      "exampleRequestKo": "cardnews_maker로 이 글을 한국어 800×800 카드뉴스 8장으로 정리해줘. 표지·핵심 설명·숫자 카드·마무리를 나누고, 글자가 넘치는 카드는 다시 조판해줘.",
+      "caveat": "Codex CLI 지원과 Playwright·Chromium HTML→PNG 경로를 원문에서 확인했습니다. Node.js 18+가 필요합니다. 공개 결과 이미지 예시는 확인하지 못했으며 설치·실행 미검증입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "bear2u-card-news-generator",
+      "skill": "card-news-generator",
+      "titleKo": "짧은 한국어 카드 시리즈",
+      "oneLine": "짧은 제목과 설명을 단색 또는 사진 배경의 600×600 카드로 만듭니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 게시물",
+        "짧은 팁",
+        "사진 위 문구"
+      ],
+      "moods": [
+        "심플한",
+        "사진 배경",
+        "베이지",
+        "민트",
+        "텍스트 중심"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/bear2u/my-skills",
+      "skillUrl": "https://github.com/bear2u/my-skills/blob/master/skills/card-news-generator/SKILL.md",
+      "galleryUrl": "https://github.com/bear2u/my-skills/tree/master/skills/card-news-generator",
+      "previewUrls": [],
+      "previewKind": "none",
+      "exampleRequestKo": "card-news-generator 방식으로 ‘첫 상담에서 피할 질문 5개’를 600×600 한국어 카드 5장으로 만들어줘. 밝은 베이지 바탕에 제목 20자 이내, 설명 60자 이내로 정리해줘.",
+      "caveat": "기본·v2 파일 내용이 거의 같아 하나로 묶었습니다. Claude용 /mnt/user-data 경로를 코덱스 작업 폴더로 바꾸고 Python 렌더링·한글 폰트를 확인해야 합니다. 공개 결과 예시와 실행은 미검증입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "moihars-carousel",
+      "skill": "carousel",
+      "titleKo": "글을 캐러셀로 재편집",
+      "oneLine": "글의 핵심 관점을 골라 PNG·LinkedIn PDF·검토용 HTML까지 만듭니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "블로그 재가공",
+        "LinkedIn PDF",
+        "인스타그램 카드뉴스"
+      ],
+      "moods": [
+        "편집물",
+        "브랜드 일관성",
+        "미니멀",
+        "텍스트 중심"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/moihars/carousel-skill",
+      "skillUrl": "https://github.com/moihars/carousel-skill/blob/main/SKILL.md",
+      "galleryUrl": "https://github.com/moihars/carousel-skill/tree/main/examples",
+      "previewUrls": [],
+      "previewKind": "none",
+      "exampleRequestKo": "carousel 스킬로 이 블로그 글을 1080×1350 카드뉴스로 바꿔줘. 먼저 서로 다른 관점 2개를 제시하고, 고른 관점으로 7장과 PDF·검토용 HTML을 제작해줘.",
+      "caveat": "Python·Playwright·img2pdf·Pillow와 brand.json 설정이 필요합니다. 공개 예제는 카드 스크립트이며 실제 PNG 예시는 확인하지 못했습니다. 기본 DM Sans 대신 한국어 폰트 확인이 필요하고 실행 미검증입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "diegoclair-social-carousel",
+      "skill": "social-carousel",
+      "titleKo": "로컬 YAML 캐러셀 엔진",
+      "oneLine": "YAML에 문구와 구조를 적고 로컬 Chrome으로 PNG·PDF를 출력합니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "LinkedIn PDF",
+        "반복 제작",
+        "브랜드 템플릿"
+      ],
+      "moods": [
+        "다크 테크",
+        "라이트 에디토리얼",
+        "모노톤",
+        "네오 브루탈",
+        "듀오톤"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/diegoclair/skills",
+      "skillUrl": "https://github.com/diegoclair/skills/blob/main/social-carousel/SKILL.md",
+      "galleryUrl": "https://github.com/diegoclair/skills/tree/main/social-carousel",
+      "previewUrls": [],
+      "previewKind": "none",
+      "exampleRequestKo": "diegoclair social-carousel로 ‘상담 후 후속 연락의 7단계’를 한국어 캐러셀로 만들어줘. 밝은 에디토리얼 테마, 4:5 비율로 문구·대비 검사를 통과한 PNG와 PDF를 출력해줘.",
+      "caveat": "Go CLI와 Chrome을 쓰는 로컬 경로이며 외부 이미지 API는 필요하지 않습니다. 브라우저 준비 방식은 SKILL과 README 설명이 달라 설치 시 확인해야 합니다. 성과·바이럴 규칙은 제작자 주장이고 실행·공개 PNG 예시는 미검증입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "itchernetski-threads-carousel",
+      "skill": "threads-carousel",
+      "titleKo": "스타일을 바꿔 보는 캐러셀 편집기",
+      "oneLine": "글을 카드로 나누고 브라우저에서 글꼴·색·배경·규격을 바꿔 출력합니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "Threads",
+        "인스타그램",
+        "발표 슬라이드"
+      ],
+      "moods": [
+        "기하학 타이포",
+        "에디토리얼",
+        "종이 노트",
+        "글로우",
+        "미니멀"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/itchernetski/threads-carousel-claude-skill",
+      "skillUrl": "https://github.com/itchernetski/threads-carousel-claude-skill/blob/main/SKILL.md",
+      "galleryUrl": "https://github.com/itchernetski/threads-carousel-claude-skill",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/itchernetski/threads-carousel-claude-skill/main/preview.png"
+      ],
+      "previewKind": "editor-preview",
+      "exampleRequestKo": "threads-carousel의 템플릿으로 ‘좋은 제안서의 5가지 조건’을 한국어 7장으로 만들어줘. 4:5 캐러셀과 16:9 발표용을 함께 미리 보고, 최종 PNG와 PDF를 출력할 수 있게 준비해줘.",
+      "caveat": "Next.js·Bun 또는 npm 기반 템플릿과 브라우저 내보내기를 확인했습니다. Claude용 작업 경로, 러시아어·영어 도구막대와 기본 라틴 폰트는 한국어 작업에 맞게 조정이 필요합니다. 실행 미검증.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "taelo-carousel-field-manual",
+      "skill": "carousel-field-manual",
+      "titleKo": "현장 매뉴얼 같은 튜토리얼 카드",
+      "oneLine": "따뜻한 종이 위에 실제 화면·메모·단계 설명을 얹은 저장형 캐러셀을 만듭니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "튜토리얼",
+        "도구 소개",
+        "사용법 카드뉴스",
+        "실험 기록"
+      ],
+      "moods": [
+        "따뜻한 종이",
+        "현장 노트",
+        "에디토리얼",
+        "손글씨 메모",
+        "설명서"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/taelo82/carousel-skills",
+      "skillUrl": "https://github.com/taelo82/carousel-skills/blob/main/skills/carousel-field-manual/SKILL.md",
+      "galleryUrl": "https://github.com/taelo82/carousel-skills#the-three-styles",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/taelo82/carousel-skills/main/previews/carousel-field-manual.png"
+      ],
+      "previewKind": "output-contact-sheet",
+      "exampleRequestKo": "carousel-field-manual로 내가 제공한 실제 화면을 써서 ‘코덱스로 카드뉴스 만드는 순서’를 한국어 9장으로 만들어줘. 따뜻한 종이·작은 손글씨 메모·단계 상자로 구성하고 4:5 PNG와 PDF를 준비해줘.",
+      "caveat": "Playwright·Chromium과 Google Fonts 연결이 필요합니다. ~/.claude 경로와 한글 글꼴을 조정해야 하며 실제 화면·숫자 자료는 사용자가 제공해야 합니다. 패키지의 세 스타일 중 하나만 대표로 등록했습니다. 실행 미검증.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "cth-carousel-engine",
+      "skill": "carousel",
+      "titleKo": "실제 캡처와 그림을 합치는 캐러셀",
+      "oneLine": "이야기와 문구를 먼저 검토하고 AI 배경에 실제 화면·로고를 합성합니다.",
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "도구 소개",
+        "실험 기록",
+        "제품 튜토리얼",
+        "브랜드 콘텐츠"
+      ],
+      "moods": [
+        "잡지 편집",
+        "종이 노트",
+        "설명형",
+        "실제 화면 중심"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/cth9191/carousel-engine",
+      "skillUrl": "https://github.com/cth9191/carousel-engine/blob/main/.claude/skills/carousel/SKILL.md",
+      "galleryUrl": "https://github.com/cth9191/carousel-engine/tree/main/carousels/2026-10-14-claude-video-free",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/cth9191/carousel-engine/main/carousels/2026-10-14-claude-video-free/contact-sheet.jpg",
+        "https://raw.githubusercontent.com/cth9191/carousel-engine/main/engine/styles/gallery.jpg"
+      ],
+      "previewKind": "output-contact-sheet",
+      "exampleRequestKo": "carousel-engine의 이야기·검수 방식을 참고해 ‘실제 업무 자동화 사례’를 한국어 8장 캐러셀로 준비해줘. 문구를 먼저 확정하고, 제공한 실제 화면만 합성할 자료로 사용해줘.",
+      "caveat": "원본은 Claude Code+로그인한 Codex CLI·지정 모델·Node 20+·Python 3.11 합성 스크립트를 전제로 합니다. 코덱스 기본 imagegen에 바로 연결되는 스킬로 분류하지 않았습니다. 경로·모델·호출 방식 이식이 필요하며 실행 미검증입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "aizzaku-aiz-infographic",
+      "skill": "aiz-infographic",
+      "titleKo": "편집 가능한 HTML 인포그래픽",
+      "oneLine": "정보 구조·화풍·차트 요소를 조합해 HTML과 공유용 PNG로 만듭니다.",
+      "useCases": [
+        "인포그래픽",
+        "지식 요약",
+        "비교 콘텐츠",
+        "보고 자료",
+        "치트시트"
+      ],
+      "moods": [
+        "벤토 그리드",
+        "에디토리얼",
+        "대시보드",
+        "설계도",
+        "포스터"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/aizzaku/aiz-infographic",
+      "skillUrl": "https://github.com/aizzaku/aiz-infographic/blob/main/SKILL.md",
+      "galleryUrl": "https://github.com/aizzaku/aiz-infographic/tree/main/examples/showcase",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/aizzaku/aiz-infographic/main/examples/showcase/styles-showcase.png",
+        "https://raw.githubusercontent.com/aizzaku/aiz-infographic/main/examples/showcase/canvases-showcase.png"
+      ],
+      "previewKind": "style-showcase",
+      "exampleRequestKo": "aiz-infographic으로 ‘영업 상담 질문의 4단계’를 한국어 포스터형 인포그래픽으로 만들어줘. 에디토리얼 스타일, 단계별 연결선과 실제 제공한 수치만 쓰고 HTML과 PNG로 내보내줘.",
+      "caveat": "Codex 지원과 HTML·PNG 출력이 명시되어 있습니다. Node.js·Python 3.9+·Playwright·Chromium이 필요합니다. 기본 라틴 폰트는 한국어 폰트로 바꿔 확인해야 하며 공개 이미지는 스타일 비교 보드입니다. 실행 미검증입니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "installed": false,
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시"
+    },
+    {
+      "id": "svg-infographic",
+      "skill": "svg-infographic",
+      "titleKo": "한국어로 그리는 구조형 인포그래픽",
+      "oneLine": "업무 흐름, 비교, 시스템 구조를 편집 가능한 SVG와 PNG로 만듭니다.",
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "moods": [
+        "미니멀",
+        "설계도",
+        "손그림",
+        "정교한"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/kyungseo/skillstead",
+      "skillUrl": "https://github.com/kyungseo/skillstead/blob/main/skills/svg-infographic/SKILL.md",
+      "galleryUrl": "https://github.com/kyungseo/skillstead",
+      "exampleRequestKo": "svg-infographic 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "Node와 비표시 브라우저가 필요한 코드 제작형입니다. 한국어/CJK를 지원하며 사진·캐릭터 중심 광고나 수치 정확성이 필요한 통계 차트는 범위 밖입니다. 공개 예제의 검증 범위와 이 위키의 실행 검증을 구분합니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    },
+    {
+      "id": "image2editable",
+      "skill": "image2editable",
+      "titleKo": "이미지에서 편집 가능한 디자인으로",
+      "oneLine": "포스터와 설명 그림의 스타일을 분석해 생성 시안과 수정 가능한 SVG·PPTX 제작으로 연결합니다.",
+      "useCases": [
+        "포스터",
+        "제품 연출",
+        "인포그래픽",
+        "편집 가능한 파일"
+      ],
+      "moods": [
+        "에디토리얼",
+        "사진",
+        "대담한",
+        "미니멀"
+      ],
+      "execution": "adapt",
+      "sourceUrl": "https://github.com/guangzhaoli/image2editable",
+      "skillUrl": "https://github.com/guangzhaoli/image2editable/blob/main/skills/image2editable/SKILL.md",
+      "galleryUrl": "https://github.com/guangzhaoli/image2editable",
+      "exampleRequestKo": "image2editable 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "Codex를 주 지원 환경으로 명시합니다. 공개 갤러리는 PNG 시각 목표이며 편집 파일 재구성까지 검증된 결과가 아닙니다. SVG/PPTX 출력과 Affinity·Illustrator 등 앱의 최종 검수를 구분해야 합니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    },
+    {
+      "id": "anthropic-art",
+      "skill": "anthropic-art",
+      "titleKo": "따뜻한 손그림 에디토리얼 일러스트",
+      "oneLine": "유기적인 밝은 면과 두꺼운 잉크 선을 SVG로 작성하고 은은한 반복 애니메이션도 만듭니다.",
+      "useCases": [
+        "블로그 삽화",
+        "대표 이미지",
+        "일러스트",
+        "움직이는 그래픽"
+      ],
+      "moods": [
+        "손그림",
+        "따뜻한",
+        "유기적인",
+        "미니멀"
+      ],
+      "execution": "code",
+      "sourceUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "skillUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/blob/master/SKILL.md",
+      "galleryUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "exampleRequestKo": "anthropic-art 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "Anthropic 공식 스킬이 아닌 커뮤니티 프로젝트입니다. SVG를 직접 작성하는 방식이라 이미지 API는 필요하지 않습니다. 원본 브랜드의 자산과 자신의 새 작품을 구분해야 합니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    },
+    {
+      "id": "imagegen-frontend-web",
+      "skill": "imagegen-frontend-web",
+      "titleKo": "섹션별 웹 디자인 이미지",
+      "oneLine": "랜딩페이지의 각 섹션을 다른 구도로 설계하면서 색과 브랜드 분위기를 일관되게 유지합니다.",
+      "useCases": [
+        "웹 시안",
+        "랜딩페이지",
+        "브랜드 보드"
+      ],
+      "moods": [
+        "에디토리얼",
+        "사진",
+        "대담한",
+        "미니멀"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/Leonxlnx/imagegen-skills",
+      "skillUrl": "https://github.com/Leonxlnx/imagegen-skills/blob/main/skills/imagegen-frontend-web/SKILL.md",
+      "galleryUrl": "https://github.com/Leonxlnx/imagegen-skills",
+      "exampleRequestKo": "imagegen-frontend-web 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "동작하는 웹사이트 대신 개발에 참고할 섹션별 이미지를 만듭니다. Codex 기본 이미지 도구와 함께 적용할 수 있으며 공개 완성 예시는 확인하지 못했습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    },
+    {
+      "id": "imagegen-frontend-mobile",
+      "skill": "imagegen-frontend-mobile",
+      "titleKo": "앱 화면과 흐름의 이미지 시안",
+      "oneLine": "온보딩, 홈, 프로필 같은 여러 앱 화면을 하나의 시각 언어로 탐색합니다.",
+      "useCases": [
+        "앱 시안",
+        "온보딩",
+        "브랜드 보드"
+      ],
+      "moods": [
+        "미니멀",
+        "입체적인",
+        "사진",
+        "일관된"
+      ],
+      "execution": "native",
+      "sourceUrl": "https://github.com/Leonxlnx/imagegen-skills",
+      "skillUrl": "https://github.com/Leonxlnx/imagegen-skills/blob/main/skills/imagegen-frontend-mobile/SKILL.md",
+      "galleryUrl": "https://github.com/Leonxlnx/imagegen-skills",
+      "exampleRequestKo": "imagegen-frontend-mobile 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "이미지 시안 제작 전용입니다. 실제 앱 코드나 작동하는 인터페이스는 별도 구현이 필요합니다. Codex 기본 이미지 도구와 함께 적용할 수 있으나 직접 실행 비교는 하지 않았습니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    },
+    {
+      "id": "terminal-poster",
+      "skill": "terminal-poster",
+      "titleKo": "터미널 감성의 기술 포스터",
+      "oneLine": "ASCII 구조도, 픽셀 히어로, 짙은 배경과 모노스페이스 타이포로 기술 주제를 표현합니다.",
+      "useCases": [
+        "포스터",
+        "기술 설명",
+        "제품 발표",
+        "인포그래픽"
+      ],
+      "moods": [
+        "레트로",
+        "터미널",
+        "픽셀 아트",
+        "어두운"
+      ],
+      "execution": "api",
+      "sourceUrl": "https://github.com/ravidsrk/agent-skills",
+      "skillUrl": "https://github.com/ravidsrk/agent-skills/blob/main/skills/terminal-poster/SKILL.md",
+      "galleryUrl": "https://github.com/ravidsrk/agent-skills",
+      "exampleRequestKo": "terminal-poster 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "기본 실행은 OpenRouter API 키와 외부 이미지 모델을 사용합니다. 공개 예시에도 오탈자·팔레트 이탈이 있다고 제작자가 밝히고 있으므로 완벽한 재현으로 보지 않습니다. 별도 요금·계정 경로를 선택했을 때만 실행합니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    },
+    {
+      "id": "higgsfield-brandkit",
+      "skill": "higgsfield-brandkit",
+      "titleKo": "브랜드북과 적용 이미지 묶음",
+      "oneLine": "색상, SVG 로고, 타이포, 패키지, 소셜 이미지와 브랜드북을 함께 관리하는 제작 흐름입니다.",
+      "useCases": [
+        "브랜드 보드",
+        "로고 방향",
+        "포스터",
+        "제품 연출",
+        "브랜드북"
+      ],
+      "moods": [
+        "일관된",
+        "럭셔리",
+        "에디토리얼"
+      ],
+      "execution": "service",
+      "sourceUrl": "https://github.com/higgsfield-ai/skills",
+      "skillUrl": "https://github.com/higgsfield-ai/skills/blob/main/higgsfield-brandkit/SKILL.md",
+      "galleryUrl": "https://github.com/higgsfield-ai/skills",
+      "exampleRequestKo": "higgsfield-brandkit 지침으로 내 주제의 한국어 이미지를 만들어줘. 선택한 예시의 시각적 특징을 적용하고 원본과 제작 결과를 구분해줘.",
+      "caveat": "Higgsfield CLI와 인증된 워크스페이스가 필요하며 생성은 외부 서비스의 요금·사용량을 따릅니다. 로컬 렌더와 PPTX/PDF 검수 도구도 출력 단계에 따라 필요합니다. 코덱스 기본 도구만으로 모든 기능이 실행되는 스킬은 아닙니다.",
+      "verifiedAt": "2026-12-01",
+      "verification": "source-reviewed",
+      "verificationLabel": "문서 확인 · 자체 생성 비교 미실시",
+      "installed": false
+    }
+  ],
+  "styles": [
+    {
+      "id": "baoyu-xhs-images-bold",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "대담한 그래픽",
+      "description": "긴 내용을 1~10장의 이미지 카드로 나누고 시리즈의 분위기를 이어갑니다.",
+      "moods": [
+        "대담한",
+        "팝아트",
+        "강한 색"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-bold.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/bold.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-xhs-images",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images의 bold 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 대담한, 팝아트, 강한 색. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-infographic-claymation",
+      "skillId": "baoyu-infographic",
+      "titleKo": "클레이 3D",
+      "description": "내용에 맞는 정보 구조와 화풍을 골라 한 장의 설명 그림으로 정리합니다.",
+      "moods": [
+        "클레이 3D",
+        "귀여운",
+        "입체적인"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-claymation.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/claymation.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-infographic",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic의 claymation 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 클레이 3D, 귀여운, 입체적인. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "xhae-card-designer-1-hero",
+      "skillId": "xhae-card-designer",
+      "titleKo": "한국어 브랜드 카드 보드",
+      "description": "한국어 브랜드 카드 디자이너 · 저장소 소개용 쇼케이스 보드",
+      "moods": [
+        "브랜드 일관성",
+        "미니멀",
+        "한국어 중심",
+        "대담한 그래픽"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "브랜드 콘텐츠",
+        "인스타그램 캐러셀",
+        "지식 요약"
+      ],
+      "image": "assets/image-skills/xhae-card-designer-1-hero.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/xhae123/card-designer/main/docs/hero.png",
+      "sourcePage": "https://github.com/xhae123/card-designer",
+      "credit": "xhae123/card-designer",
+      "previewKind": "제작자 소개용 쇼케이스 보드",
+      "exampleRequestKo": "card-designer로 판매왕신종호의 ‘고객의 진짜 고민을 찾는 질문 5개’ 카드뉴스 6장을 만들어줘. 한국어 가독성을 우선하고, 브랜드 색과 반복할 시각 규칙을 함께 정해줘.",
+      "width": 1800,
+      "height": 600
+    },
+    {
+      "id": "baoyu-cover-image-bold-editorial",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "대담한 잡지 스타일",
+      "description": "구도, 색, 표현 기법, 문구, 분위기를 나눠 정해 표지 이미지를 만듭니다.",
+      "moods": [
+        "에디토리얼",
+        "대담한",
+        "잡지 광고"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-bold-editorial.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/bold-editorial.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image의 bold-editorial 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 에디토리얼, 대담한, 잡지 광고. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "editorial-s1-cool-optical",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "차가운 광학",
+      "description": "굴절광과 서리 질감을 쓰는 기술·추상 개념 표지",
+      "moods": [
+        "광학",
+        "차가운",
+        "몽환적인"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s1-cool-optical.jpg",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s1-cool-optical.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#%E6%95%88%E6%9E%9C%E7%A4%BA%E4%BE%8B",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover의 S1 cool-optical 방향으로 위에서 지정한 주제와 비율을 적용해줘. 문구 요청이 없으면 순수 이미지로 만들어줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE"
+    },
+    {
+      "id": "baoyu-slide-deck-1-bold-editorial",
+      "skillId": "baoyu-slide-deck",
+      "titleKo": "대담한 에디토리얼 슬라이드",
+      "description": "읽으며 넘기는 이미지 슬라이드 · 제작자 공개 결과 예시",
+      "moods": [
+        "에디토리얼",
+        "대담한"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "슬라이드",
+        "교육 자료",
+        "보고 자료"
+      ],
+      "image": "assets/image-skills/baoyu-slide-deck-1-bold-editorial.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/slide-deck-styles/bold-editorial.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-slide-deck",
+      "credit": "JimLiu/baoyu-skills",
+      "previewKind": "제작자 공개 결과 예시",
+      "exampleRequestKo": "baoyu-slide-deck의 bold-editorial 방향을 선택한 주제·비율에 적용해줘. 한국어 문구와 이미지 슬라이드를 구성하고 현재 Codex 기본 imagegen을 사용해줘.",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "taelo-carousel-field-manual-1-carousel-field-manual",
+      "skillId": "taelo-carousel-field-manual",
+      "titleKo": "튜토리얼 카드 시리즈",
+      "description": "현장 매뉴얼 같은 튜토리얼 카드 · 여러 장의 결과를 모은 보드",
+      "moods": [
+        "따뜻한 종이",
+        "현장 노트",
+        "에디토리얼",
+        "손글씨 메모",
+        "설명서"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "튜토리얼",
+        "도구 소개",
+        "사용법 카드뉴스",
+        "실험 기록"
+      ],
+      "image": "assets/image-skills/taelo-carousel-field-manual-1-carousel-field-manual.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/taelo82/carousel-skills/main/previews/carousel-field-manual.png",
+      "sourcePage": "https://github.com/taelo82/carousel-skills#the-three-styles",
+      "credit": "taelo82/carousel-skills",
+      "previewKind": "공개 결과 모음 보드",
+      "exampleRequestKo": "carousel-field-manual로 내가 제공한 실제 화면을 써서 ‘코덱스로 카드뉴스 만드는 순서’를 한국어 9장으로 만들어줘. 따뜻한 종이·작은 손글씨 메모·단계 상자로 구성하고 4:5 PNG와 PDF를 준비해줘.",
+      "width": 940,
+      "height": 1165
+    },
+    {
+      "id": "epic-coffee-botanical",
+      "skillId": "epic-infographics",
+      "titleKo": "커피나무",
+      "description": "박물학 도판 스타일의 식물·커피 인포그래픽",
+      "moods": [
+        "도감",
+        "빈티지",
+        "수채화"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-coffee-botanical.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/coffee-botanical/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/coffee-botanical",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics의 naturalist-plate 방향으로 위에서 지정한 주제와 비율을 적용해줘. 데이터는 제공된 근거만 쓰고 PNG와 편집 가능한 HTML을 남겨줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-comic-webtoon",
+      "skillId": "baoyu-comic",
+      "titleKo": "세로 웹툰",
+      "description": "이야기와 지식을 캐릭터 시트, 컷 구성, 여러 페이지의 만화로 펼칩니다.",
+      "moods": [
+        "만화풍",
+        "세로 웹툰",
+        "따뜻한"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-webtoon.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/webtoon.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-comic",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic의 webtoon 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 만화풍, 세로 웹툰, 따뜻한. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "editable-clip",
+      "skillId": "image2editable",
+      "titleKo": "연구 프레임워크",
+      "description": "포스터와 설명 그림의 스타일을 분석해 생성 시안과 수정 가능한 SVG·PPTX 제작으로 연결합니다.",
+      "moods": [
+        "설계도",
+        "정교한",
+        "미니멀"
+      ],
+      "useCases": [
+        "포스터",
+        "제품 연출",
+        "인포그래픽",
+        "편집 가능한 파일"
+      ],
+      "image": "assets/image-skills/editable-clip.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/guangzhaoli/image2editable/main/assets/gallery/clip.png",
+      "sourcePage": "https://github.com/guangzhaoli/image2editable",
+      "credit": "guangzhaoli/image2editable",
+      "previewKind": "제작자 공개 PNG 시각 목표 · 편집 파일 미검증",
+      "licenseUrl": "https://github.com/guangzhaoli/image2editable/blob/main/LICENSE",
+      "exampleRequestKo": "image2editable 지침으로 선택한 연구 프레임워크 방향을 내 주제에 적용해줘. 느낌: 설계도, 정교한, 미니멀. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1586,
+      "height": 992
+    },
+    {
+      "id": "svg-approval-gate",
+      "skillId": "svg-infographic",
+      "titleKo": "요청은 승인 게이트를 지난다",
+      "description": "하나의 승인 gate 또는 checkpoint가 있는 단순 요청 경로에 사용합니다. 전체 sequence diagram은 범위에 포함하지 않습니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-approval-gate.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/approval-gate/approval-gate.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 요청은 승인 게이트를 지난다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 672
+    },
+    {
+      "id": "handdrawn-anthropic-art-scroll-peak-animated",
+      "skillId": "anthropic-art",
+      "titleKo": "두루마리와 손",
+      "description": "유기적인 밝은 면과 두꺼운 잉크 선을 SVG로 작성하고 은은한 반복 애니메이션도 만듭니다.",
+      "moods": [
+        "손그림",
+        "따뜻한",
+        "유기적인"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "대표 이미지",
+        "일러스트",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/handdrawn-anthropic-art-scroll-peak-animated.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/master/examples/anthropic-art-scroll-peak-animated.svg",
+      "sourcePage": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "credit": "AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "previewKind": "제작자 공개 SVG 애니메이션",
+      "licenseUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/blob/master/LICENSE",
+      "exampleRequestKo": "anthropic-art 지침으로 선택한 두루마리와 손 방향을 내 주제에 적용해줘. 느낌: 손그림, 따뜻한, 유기적인. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘."
+    },
+    {
+      "id": "baoyu-article-illustrator-editorial",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "에디토리얼 삽화",
+      "description": "글을 읽고 그림이 필요한 위치와 표현 방식을 골라 관련 삽화를 만듭니다.",
+      "moods": [
+        "에디토리얼",
+        "손그림",
+        "차분한"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-editorial.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/editorial.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-article-illustrator",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator의 editorial 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 에디토리얼, 손그림, 차분한. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "terminal-cluster-a-stack",
+      "skillId": "terminal-poster",
+      "titleKo": "ASCII 터미널 구조도",
+      "description": "ASCII 구조도, 픽셀 히어로, 짙은 배경과 모노스페이스 타이포로 기술 주제를 표현합니다.",
+      "moods": [
+        "터미널",
+        "어두운",
+        "정교한"
+      ],
+      "useCases": [
+        "포스터",
+        "기술 설명",
+        "제품 발표",
+        "인포그래픽"
+      ],
+      "image": "assets/image-skills/terminal-cluster-a-stack.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/ravidsrk/agent-skills/main/skills/terminal-poster/assets/examples/cluster-a-stack.png",
+      "sourcePage": "https://github.com/ravidsrk/agent-skills",
+      "credit": "ravidsrk/agent-skills",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/ravidsrk/agent-skills/blob/main/LICENSE",
+      "exampleRequestKo": "terminal-poster 지침으로 선택한 ASCII 터미널 구조도 방향을 내 주제에 적용해줘. 느낌: 터미널, 어두운, 정교한. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 848,
+      "height": 1264
+    },
+    {
+      "id": "itchernetski-threads-carousel-1-preview",
+      "skillId": "itchernetski-threads-carousel",
+      "titleKo": "캐러셀 편집 화면",
+      "description": "스타일을 바꿔 보는 캐러셀 편집기 · 편집기 미리보기 화면",
+      "moods": [
+        "기하학 타이포",
+        "에디토리얼",
+        "종이 노트",
+        "글로우",
+        "미니멀"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "Threads",
+        "인스타그램",
+        "발표 슬라이드"
+      ],
+      "image": "assets/image-skills/itchernetski-threads-carousel-1-preview.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/itchernetski/threads-carousel-claude-skill/main/preview.png",
+      "sourcePage": "https://github.com/itchernetski/threads-carousel-claude-skill",
+      "credit": "itchernetski/threads-carousel-claude-skill",
+      "previewKind": "공개 편집기 미리보기",
+      "exampleRequestKo": "threads-carousel의 템플릿으로 ‘좋은 제안서의 5가지 조건’을 한국어 7장으로 만들어줘. 4:5 캐러셀과 16:9 발표용을 함께 미리 보고, 최종 PNG와 PDF를 출력할 수 있게 준비해줘.",
+      "width": 1800,
+      "height": 830
+    },
+    {
+      "id": "cth-carousel-engine-1-contact-sheet",
+      "skillId": "cth-carousel-engine",
+      "titleKo": "실제 캡처 캐러셀 모음",
+      "description": "실제 캡처와 그림을 합치는 캐러셀 · 여러 장의 결과를 모은 보드",
+      "moods": [
+        "잡지 편집",
+        "종이 노트",
+        "설명형",
+        "실제 화면 중심"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "도구 소개",
+        "실험 기록",
+        "제품 튜토리얼",
+        "브랜드 콘텐츠"
+      ],
+      "image": "assets/image-skills/cth-carousel-engine-1-contact-sheet.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/cth9191/carousel-engine/main/carousels/2026-10-14-claude-video-free/contact-sheet.jpg",
+      "sourcePage": "https://github.com/cth9191/carousel-engine/tree/main/carousels/2026-10-14-claude-video-free",
+      "credit": "cth9191/carousel-engine",
+      "previewKind": "공개 결과 모음 보드",
+      "exampleRequestKo": "carousel-engine의 이야기·검수 방식을 참고해 ‘실제 업무 자동화 사례’를 한국어 8장 캐러셀로 준비해줘. 문구를 먼저 확정하고, 제공한 실제 화면만 합성할 자료로 사용해줘.",
+      "width": 1800,
+      "height": 1046
+    },
+    {
+      "id": "aizzaku-aiz-infographic-1-styles-showcase",
+      "skillId": "aizzaku-aiz-infographic",
+      "titleKo": "인포그래픽 스타일 비교",
+      "description": "편집 가능한 HTML 인포그래픽 · 스타일·구조 비교 보드",
+      "moods": [
+        "벤토 그리드",
+        "에디토리얼",
+        "대시보드",
+        "설계도",
+        "포스터"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "지식 요약",
+        "비교 콘텐츠",
+        "보고 자료",
+        "치트시트"
+      ],
+      "image": "assets/image-skills/aizzaku-aiz-infographic-1-styles-showcase.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/aizzaku/aiz-infographic/main/examples/showcase/styles-showcase.png",
+      "sourcePage": "https://github.com/aizzaku/aiz-infographic/tree/main/examples/showcase",
+      "credit": "aizzaku/aiz-infographic",
+      "previewKind": "공개 스타일·구조 비교 보드",
+      "exampleRequestKo": "aiz-infographic으로 ‘영업 상담 질문의 4단계’를 한국어 포스터형 인포그래픽으로 만들어줘. 에디토리얼 스타일, 단계별 연결선과 실제 제공한 수치만 쓰고 HTML과 PNG로 내보내줘.",
+      "width": 1800,
+      "height": 973
+    },
+    {
+      "id": "baoyu-xhs-images-minimal",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "미니멀",
+      "description": "긴 내용을 1~10장의 이미지 카드로 나누고 시리즈의 분위기를 이어갑니다.",
+      "moods": [
+        "미니멀",
+        "차분한",
+        "여백"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-minimal.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/minimal.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-xhs-images",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images의 minimal 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 미니멀, 차분한, 여백. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-infographic-technical-schematic",
+      "skillId": "baoyu-infographic",
+      "titleKo": "기술 설계도",
+      "description": "내용에 맞는 정보 구조와 화풍을 골라 한 장의 설명 그림으로 정리합니다.",
+      "moods": [
+        "설계도",
+        "정교한",
+        "기술적인"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-technical-schematic.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/technical-schematic.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-infographic",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic의 technical-schematic 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 설계도, 정교한, 기술적인. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-cover-image-dark-atmospheric",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "어두운 분위기",
+      "description": "구도, 색, 표현 기법, 문구, 분위기를 나눠 정해 표지 이미지를 만듭니다.",
+      "moods": [
+        "어두운",
+        "시네마틱",
+        "몽환적인"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-dark-atmospheric.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/dark-atmospheric.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image의 dark-atmospheric 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 어두운, 시네마틱, 몽환적인. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "editorial-s2-organic-bloom",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "유기적 꽃 형태",
+      "description": "꽃잎과 유기적 매크로 형태를 쓰는 생명·창의 주제 표지",
+      "moods": [
+        "유기적인",
+        "꽃",
+        "부드러운"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s2-organic-bloom.jpg",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s2-organic-bloom.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#%E6%95%88%E6%9E%9C%E7%A4%BA%E4%BE%8B",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover의 S2 organic-bloom 방향으로 위에서 지정한 주제와 비율을 적용해줘. 문구 요청이 없으면 순수 이미지로 만들어줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE"
+    },
+    {
+      "id": "baoyu-slide-deck-2-chalkboard",
+      "skillId": "baoyu-slide-deck",
+      "titleKo": "칠판 같은 설명 슬라이드",
+      "description": "읽으며 넘기는 이미지 슬라이드 · 제작자 공개 결과 예시",
+      "moods": [
+        "칠판",
+        "손그림",
+        "교육용"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "슬라이드",
+        "교육 자료",
+        "보고 자료"
+      ],
+      "image": "assets/image-skills/baoyu-slide-deck-2-chalkboard.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/slide-deck-styles/chalkboard.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-slide-deck",
+      "credit": "JimLiu/baoyu-skills",
+      "previewKind": "제작자 공개 결과 예시",
+      "exampleRequestKo": "baoyu-slide-deck의 chalkboard 방향을 선택한 주제·비율에 적용해줘. 한국어 문구와 이미지 슬라이드를 구성하고 현재 Codex 기본 imagegen을 사용해줘.",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "epic-rocket-launch",
+      "skillId": "epic-infographics",
+      "titleKo": "궤도 발사",
+      "description": "청사진 스타일의 로켓 발사 설명 인포그래픽",
+      "moods": [
+        "설계도",
+        "기술적인",
+        "어두운"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-rocket-launch.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/rocket-launch/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/rocket-launch",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics의 blueprint 방향으로 위에서 지정한 주제와 비율을 적용해줘. 데이터는 제공된 근거만 쓰고 PNG와 편집 가능한 HTML을 남겨줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-comic-cinematic",
+      "skillId": "baoyu-comic",
+      "titleKo": "영화 같은 컷 구성",
+      "description": "이야기와 지식을 캐릭터 시트, 컷 구성, 여러 페이지의 만화로 펼칩니다.",
+      "moods": [
+        "만화풍",
+        "시네마틱",
+        "극적인"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-cinematic.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/cinematic.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-comic",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic의 cinematic 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 만화풍, 시네마틱, 극적인. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "editable-water-cycle",
+      "skillId": "image2editable",
+      "titleKo": "물의 순환 설명",
+      "description": "포스터와 설명 그림의 스타일을 분석해 생성 시안과 수정 가능한 SVG·PPTX 제작으로 연결합니다.",
+      "moods": [
+        "교육용",
+        "부드러운",
+        "일러스트"
+      ],
+      "useCases": [
+        "포스터",
+        "제품 연출",
+        "인포그래픽",
+        "편집 가능한 파일"
+      ],
+      "image": "assets/image-skills/editable-water-cycle.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/guangzhaoli/image2editable/main/assets/gallery/water-cycle.png",
+      "sourcePage": "https://github.com/guangzhaoli/image2editable",
+      "credit": "guangzhaoli/image2editable",
+      "previewKind": "제작자 공개 PNG 시각 목표 · 편집 파일 미검증",
+      "licenseUrl": "https://github.com/guangzhaoli/image2editable/blob/main/LICENSE",
+      "exampleRequestKo": "image2editable 지침으로 선택한 물의 순환 설명 방향을 내 주제에 적용해줘. 느낌: 교육용, 부드러운, 일러스트. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1586,
+      "height": 992
+    },
+    {
+      "id": "svg-before-after",
+      "skillId": "svg-infographic",
+      "titleKo": "자동화가 배포 시간을 줄였다",
+      "description": "마이그레이션, 현대화, 리팩터링 결과나 trade-off를 변경 전과 후로 비교할 때 사용합니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-before-after.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/before-after/before-after.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 자동화가 배포 시간을 줄였다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 640
+    },
+    {
+      "id": "handdrawn-extended-thinking-animated",
+      "skillId": "anthropic-art",
+      "titleKo": "생각하는 구조",
+      "description": "유기적인 밝은 면과 두꺼운 잉크 선을 SVG로 작성하고 은은한 반복 애니메이션도 만듭니다.",
+      "moods": [
+        "손그림",
+        "따뜻한",
+        "유기적인"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "대표 이미지",
+        "일러스트",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/handdrawn-extended-thinking-animated.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/master/examples/extended-thinking-animated.svg",
+      "sourcePage": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "credit": "AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "previewKind": "제작자 공개 SVG 애니메이션",
+      "licenseUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/blob/master/LICENSE",
+      "exampleRequestKo": "anthropic-art 지침으로 선택한 생각하는 구조 방향을 내 주제에 적용해줘. 느낌: 손그림, 따뜻한, 유기적인. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘."
+    },
+    {
+      "id": "baoyu-article-illustrator-watercolor",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "수채화",
+      "description": "글을 읽고 그림이 필요한 위치와 표현 방식을 골라 관련 삽화를 만듭니다.",
+      "moods": [
+        "수채화",
+        "따뜻한",
+        "부드러운"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-watercolor.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/watercolor.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-article-illustrator",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator의 watercolor 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 수채화, 따뜻한, 부드러운. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "terminal-cluster-c2-walkbot",
+      "skillId": "terminal-poster",
+      "titleKo": "픽셀 캐릭터 제품 포스터",
+      "description": "ASCII 구조도, 픽셀 히어로, 짙은 배경과 모노스페이스 타이포로 기술 주제를 표현합니다.",
+      "moods": [
+        "픽셀 아트",
+        "레트로",
+        "대담한"
+      ],
+      "useCases": [
+        "포스터",
+        "기술 설명",
+        "제품 발표",
+        "인포그래픽"
+      ],
+      "image": "assets/image-skills/terminal-cluster-c2-walkbot.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/ravidsrk/agent-skills/main/skills/terminal-poster/assets/examples/cluster-c2-walkbot.jpg",
+      "sourcePage": "https://github.com/ravidsrk/agent-skills",
+      "credit": "ravidsrk/agent-skills",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/ravidsrk/agent-skills/blob/main/LICENSE",
+      "exampleRequestKo": "terminal-poster 지침으로 선택한 픽셀 캐릭터 제품 포스터 방향을 내 주제에 적용해줘. 느낌: 픽셀 아트, 레트로, 대담한. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 848,
+      "height": 1264
+    },
+    {
+      "id": "cth-carousel-engine-2-gallery",
+      "skillId": "cth-carousel-engine",
+      "titleKo": "캐러셀 스타일 모음",
+      "description": "실제 캡처와 그림을 합치는 캐러셀 · 여러 장의 결과를 모은 보드",
+      "moods": [
+        "잡지 편집",
+        "종이 노트",
+        "설명형",
+        "실제 화면 중심"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "도구 소개",
+        "실험 기록",
+        "제품 튜토리얼",
+        "브랜드 콘텐츠"
+      ],
+      "image": "assets/image-skills/cth-carousel-engine-2-gallery.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/cth9191/carousel-engine/main/engine/styles/gallery.jpg",
+      "sourcePage": "https://github.com/cth9191/carousel-engine/tree/main/engine/styles",
+      "credit": "cth9191/carousel-engine",
+      "previewKind": "공개 결과 모음 보드",
+      "exampleRequestKo": "carousel-engine의 이야기·검수 방식을 참고해 ‘실제 업무 자동화 사례’를 한국어 8장 캐러셀로 준비해줘. 문구를 먼저 확정하고, 제공한 실제 화면만 합성할 자료로 사용해줘.",
+      "width": 592,
+      "height": 1800
+    },
+    {
+      "id": "aizzaku-aiz-infographic-2-canvases-showcase",
+      "skillId": "aizzaku-aiz-infographic",
+      "titleKo": "정보 구성과 비율 비교",
+      "description": "편집 가능한 HTML 인포그래픽 · 스타일·구조 비교 보드",
+      "moods": [
+        "벤토 그리드",
+        "에디토리얼",
+        "대시보드",
+        "설계도",
+        "포스터"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "지식 요약",
+        "비교 콘텐츠",
+        "보고 자료",
+        "치트시트"
+      ],
+      "image": "assets/image-skills/aizzaku-aiz-infographic-2-canvases-showcase.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/aizzaku/aiz-infographic/main/examples/showcase/canvases-showcase.png",
+      "sourcePage": "https://github.com/aizzaku/aiz-infographic/tree/main/examples/showcase",
+      "credit": "aizzaku/aiz-infographic",
+      "previewKind": "공개 스타일·구조 비교 보드",
+      "exampleRequestKo": "aiz-infographic으로 ‘영업 상담 질문의 4단계’를 한국어 포스터형 인포그래픽으로 만들어줘. 에디토리얼 스타일, 단계별 연결선과 실제 제공한 수치만 쓰고 HTML과 PNG로 내보내줘.",
+      "width": 1800,
+      "height": 1563
+    },
+    {
+      "id": "baoyu-xhs-images-notion",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "노트형 손그림",
+      "description": "긴 내용을 1~10장의 이미지 카드로 나누고 시리즈의 분위기를 이어갑니다.",
+      "moods": [
+        "노트 필기",
+        "손그림",
+        "미니멀"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-notion.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/notion.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-xhs-images",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images의 notion 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 노트 필기, 손그림, 미니멀. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-infographic-origami",
+      "skillId": "baoyu-infographic",
+      "titleKo": "종이접기",
+      "description": "내용에 맞는 정보 구조와 화풍을 골라 한 장의 설명 그림으로 정리합니다.",
+      "moods": [
+        "종이공예",
+        "기하학",
+        "따뜻한"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-origami.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/origami.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-infographic",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic의 origami 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 종이공예, 기하학, 따뜻한. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-cover-image-minimal",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "미니멀",
+      "description": "구도, 색, 표현 기법, 문구, 분위기를 나눠 정해 표지 이미지를 만듭니다.",
+      "moods": [
+        "미니멀",
+        "차분한",
+        "여백"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-minimal.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/minimal.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image의 minimal 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 미니멀, 차분한, 여백. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "editorial-s8-semantic-object",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "의미를 담은 실물",
+      "description": "주제와 연결된 실물을 촉각적인 매크로 사진으로 표현한 표지",
+      "moods": [
+        "사진",
+        "접사",
+        "에디토리얼"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s8-semantic-object.jpg",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s8-semantic-object.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#%E6%95%88%E6%9E%9C%E7%A4%BA%E4%BE%8B",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover의 S8 semantic-object 방향으로 위에서 지정한 주제와 비율을 적용해줘. 문구 요청이 없으면 순수 이미지로 만들어줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE"
+    },
+    {
+      "id": "baoyu-slide-deck-3-blueprint",
+      "skillId": "baoyu-slide-deck",
+      "titleKo": "설계도 슬라이드",
+      "description": "읽으며 넘기는 이미지 슬라이드 · 제작자 공개 결과 예시",
+      "moods": [
+        "설계도",
+        "정교한"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "슬라이드",
+        "교육 자료",
+        "보고 자료"
+      ],
+      "image": "assets/image-skills/baoyu-slide-deck-3-blueprint.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/slide-deck-styles/blueprint.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-slide-deck",
+      "credit": "JimLiu/baoyu-skills",
+      "previewKind": "제작자 공개 결과 예시",
+      "exampleRequestKo": "baoyu-slide-deck의 blueprint 방향을 선택한 주제·비율에 적용해줘. 한국어 문구와 이미지 슬라이드를 구성하고 현재 Codex 기본 imagegen을 사용해줘.",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "epic-streaming-wars",
+      "skillId": "epic-infographics",
+      "titleKo": "스트리밍 전쟁",
+      "description": "짙은 유리·극장 조명 스타일의 서비스 비교 인포그래픽",
+      "moods": [
+        "어두운",
+        "시네마틱",
+        "유리"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-streaming-wars.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/streaming-wars/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/streaming-wars",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics의 dark-glass 방향으로 위에서 지정한 주제와 비율을 적용해줘. 데이터는 제공된 근거만 쓰고 PNG와 편집 가능한 HTML을 남겨줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-comic-standard",
+      "skillId": "baoyu-comic",
+      "titleKo": "기본 컷 구성",
+      "description": "이야기와 지식을 캐릭터 시트, 컷 구성, 여러 페이지의 만화로 펼칩니다.",
+      "moods": [
+        "만화풍",
+        "이야기",
+        "따뜻한"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-standard.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/standard.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-comic",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic의 standard 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 만화풍, 이야기, 따뜻한. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "editable-speaker",
+      "skillId": "image2editable",
+      "titleKo": "제품 에디토리얼",
+      "description": "포스터와 설명 그림의 스타일을 분석해 생성 시안과 수정 가능한 SVG·PPTX 제작으로 연결합니다.",
+      "moods": [
+        "사진",
+        "에디토리얼",
+        "차분한"
+      ],
+      "useCases": [
+        "포스터",
+        "제품 연출",
+        "인포그래픽",
+        "편집 가능한 파일"
+      ],
+      "image": "assets/image-skills/editable-speaker.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/guangzhaoli/image2editable/main/assets/gallery/speaker.png",
+      "sourcePage": "https://github.com/guangzhaoli/image2editable",
+      "credit": "guangzhaoli/image2editable",
+      "previewKind": "제작자 공개 PNG 시각 목표 · 편집 파일 미검증",
+      "licenseUrl": "https://github.com/guangzhaoli/image2editable/blob/main/LICENSE",
+      "exampleRequestKo": "image2editable 지침으로 선택한 제품 에디토리얼 방향을 내 주제에 적용해줘. 느낌: 사진, 에디토리얼, 차분한. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "id": "svg-cards-kpi-grid",
+      "skillId": "svg-infographic",
+      "titleKo": "핵심 4가지를 한눈에",
+      "description": "소수의 핵심 항목이나 수치를 같은 크기의 카드로 요약할 때 사용합니다. 기능, 원칙, 상태 수, capability 요약에는 맞지만 데이터 정확성을 주장하는 chart에는 맞지 않습니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-cards-kpi-grid.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/cards-kpi-grid/cards-kpi-grid.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 핵심 4가지를 한눈에 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 864
+    },
+    {
+      "id": "handdrawn-agents-tool-execution-blog-animated",
+      "skillId": "anthropic-art",
+      "titleKo": "도구를 사용하는 에이전트",
+      "description": "유기적인 밝은 면과 두꺼운 잉크 선을 SVG로 작성하고 은은한 반복 애니메이션도 만듭니다.",
+      "moods": [
+        "손그림",
+        "따뜻한",
+        "유기적인"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "대표 이미지",
+        "일러스트",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/handdrawn-agents-tool-execution-blog-animated.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/master/examples/agents-tool-execution-blog-animated.svg",
+      "sourcePage": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "credit": "AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "previewKind": "제작자 공개 SVG 애니메이션",
+      "licenseUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/blob/master/LICENSE",
+      "exampleRequestKo": "anthropic-art 지침으로 선택한 도구를 사용하는 에이전트 방향을 내 주제에 적용해줘. 느낌: 손그림, 따뜻한, 유기적인. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘."
+    },
+    {
+      "id": "baoyu-article-illustrator-notion",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "노트형 손그림",
+      "description": "글을 읽고 그림이 필요한 위치와 표현 방식을 골라 관련 삽화를 만듭니다.",
+      "moods": [
+        "노트 필기",
+        "손그림",
+        "미니멀"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-notion.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/notion.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills#baoyu-article-illustrator",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator의 notion 방향을 사용해 내 주제의 한국어 이미지를 만들어줘. 느낌: 노트 필기, 손그림, 미니멀. 코덱스 기본 이미지 도구를 사용해줘.",
+      "previewKind": "제작자 공개 스타일·레이아웃 예시",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE"
+    },
+    {
+      "id": "terminal-cluster-b-maturity",
+      "skillId": "terminal-poster",
+      "titleKo": "성숙도 단계 포스터",
+      "description": "ASCII 구조도, 픽셀 히어로, 짙은 배경과 모노스페이스 타이포로 기술 주제를 표현합니다.",
+      "moods": [
+        "비교",
+        "터미널",
+        "대담한"
+      ],
+      "useCases": [
+        "포스터",
+        "기술 설명",
+        "제품 발표",
+        "인포그래픽"
+      ],
+      "image": "assets/image-skills/terminal-cluster-b-maturity.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/ravidsrk/agent-skills/main/skills/terminal-poster/assets/examples/cluster-b-maturity.png",
+      "sourcePage": "https://github.com/ravidsrk/agent-skills",
+      "credit": "ravidsrk/agent-skills",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/ravidsrk/agent-skills/blob/main/LICENSE",
+      "exampleRequestKo": "terminal-poster 지침으로 선택한 성숙도 단계 포스터 방향을 내 주제에 적용해줘. 느낌: 비교, 터미널, 대담한. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 848,
+      "height": 1264
+    },
+    {
+      "id": "baoyu-xhs-images-cute",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "귀여운 카드",
+      "description": "둥근 캐릭터와 밝은 장식으로 핵심을 친근하게 전하는 카드뉴스.",
+      "moods": [
+        "귀여운",
+        "밝은",
+        "캐릭터"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-cute.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/cute.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/xhs-images-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images로 내 주제의 한국어 자료를 만들어줘. '귀여운 카드' 예시의 둥근 캐릭터와 밝은 장식으로 핵심을 친근하게 전하는 카드뉴스 느낌을 적용해줘. 한 장에 핵심 하나씩 나누고 시리즈의 색·캐릭터·문구 위계를 유지해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-craft-handmade",
+      "skillId": "baoyu-infographic",
+      "titleKo": "종이와 손그림",
+      "description": "종이 질감과 손으로 그린 선을 함께 사용하는 공예풍 인포그래픽.",
+      "moods": [
+        "손그림",
+        "종이공예",
+        "따뜻한"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-craft-handmade.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/craft-handmade.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '종이와 손그림' 예시의 종이 질감과 손으로 그린 선을 함께 사용하는 공예풍 인포그래픽 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-blueprint",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "청사진 표지",
+      "description": "설계도 같은 가는 선과 기술적 도식을 활용하는 표지.",
+      "moods": [
+        "설계도",
+        "기술적인",
+        "차가운"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-blueprint.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/blueprint.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '청사진 표지' 예시의 설계도 같은 가는 선과 기술적 도식을 활용하는 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "editorial-s3-aurora-film",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "오로라 빛의 막",
+      "description": "보라·분홍·얼음빛의 반투명한 빛 층을 사용하는 표지.",
+      "moods": [
+        "몽환적인",
+        "오로라",
+        "빛"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s3-aurora-film.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s3-aurora-film.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#效果示例",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 내 주제의 한국어 표지를 만들어줘. S3 aurora-film 방향과 내가 고른 분위기를 유지해줘. 콘텐츠 모드·문구·비율은 내 사용처에 맞춰 확인하고 코덱스 기본 이미지 도구로 만들어줘.",
+      "previewKind": "제작자 공개 테스트 출력",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "epic-visit-mars",
+      "skillId": "epic-infographics",
+      "titleKo": "화성 방문",
+      "description": "국립공원 포스터 스타일의 화성 인포그래픽",
+      "moods": [
+        "레트로",
+        "포스터",
+        "대담한"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-visit-mars.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/visit-mars/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/visit-mars",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics의 park-poster 방향으로 위에서 지정한 주제와 비율을 적용해줘. 데이터는 제공된 근거만 쓰고 PNG와 편집 가능한 HTML을 남겨줘.",
+      "previewKind": "제작자 공개 예시",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE"
+    },
+    {
+      "id": "baoyu-comic-style-classic",
+      "skillId": "baoyu-comic",
+      "titleKo": "클래식 만화",
+      "description": "균일한 윤곽선과 평면 색으로 읽기 쉬운 고전 만화 느낌.",
+      "moods": [
+        "만화풍",
+        "클래식",
+        "선명한"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-classic.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/classic.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '클래식 만화' 예시의 균일한 윤곽선과 평면 색으로 읽기 쉬운 고전 만화 느낌 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "editable-night-poster",
+      "skillId": "image2editable",
+      "titleKo": "밤의 이벤트 포스터",
+      "description": "포스터와 설명 그림의 스타일을 분석해 생성 시안과 수정 가능한 SVG·PPTX 제작으로 연결합니다.",
+      "moods": [
+        "포스터",
+        "어두운",
+        "대담한"
+      ],
+      "useCases": [
+        "포스터",
+        "제품 연출",
+        "인포그래픽",
+        "편집 가능한 파일"
+      ],
+      "image": "assets/image-skills/editable-night-poster.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/guangzhaoli/image2editable/main/assets/gallery/night-poster.png",
+      "sourcePage": "https://github.com/guangzhaoli/image2editable",
+      "credit": "guangzhaoli/image2editable",
+      "previewKind": "제작자 공개 PNG 시각 목표 · 편집 파일 미검증",
+      "licenseUrl": "https://github.com/guangzhaoli/image2editable/blob/main/LICENSE",
+      "exampleRequestKo": "image2editable 지침으로 선택한 밤의 이벤트 포스터 방향을 내 주제에 적용해줘. 느낌: 포스터, 어두운, 대담한. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1054,
+      "height": 1492
+    },
+    {
+      "id": "svg-decision-matrix",
+      "skillId": "svg-infographic",
+      "titleKo": "두 축이 우선순위를 정한다",
+      "description": "선택지나 항목을 두 개의 정성적 축에 배치할 때 사용합니다. 2×2 우선순위·의사결정 사분면이나 3×3 risk grid가 해당합니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-decision-matrix.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/decision-matrix/decision-matrix.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 두 축이 우선순위를 정한다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 756
+    },
+    {
+      "id": "handdrawn-computer-use-hero-olive-animated",
+      "skillId": "anthropic-art",
+      "titleKo": "컴퓨터 작업 일러스트",
+      "description": "유기적인 밝은 면과 두꺼운 잉크 선을 SVG로 작성하고 은은한 반복 애니메이션도 만듭니다.",
+      "moods": [
+        "손그림",
+        "따뜻한",
+        "유기적인"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "대표 이미지",
+        "일러스트",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/handdrawn-computer-use-hero-olive-animated.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/master/examples/computer-use-hero-olive-animated.svg",
+      "sourcePage": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "credit": "AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL",
+      "previewKind": "제작자 공개 SVG 애니메이션",
+      "licenseUrl": "https://github.com/AbdoKnbGit/Anthropic-Hand-Drawn-Illustrations-SKILL/blob/master/LICENSE",
+      "exampleRequestKo": "anthropic-art 지침으로 선택한 컴퓨터 작업 일러스트 방향을 내 주제에 적용해줘. 느낌: 손그림, 따뜻한, 유기적인. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘."
+    },
+    {
+      "id": "baoyu-article-illustrator-blueprint",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "설계도 삽화",
+      "description": "정밀한 선과 기술적 도식으로 글의 구조와 원리를 설명하는 삽화.",
+      "moods": [
+        "설계도",
+        "기술적인",
+        "차가운"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-blueprint.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/blueprint.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/article-illustrator-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator로 내 주제의 한국어 자료를 만들어줘. '설계도 삽화' 예시의 정밀한 선과 기술적 도식으로 글의 구조와 원리를 설명하는 삽화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-xhs-images-fresh",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "산뜻한 카드",
+      "description": "가볍고 깨끗한 색상과 여백으로 읽기 쉽게 정리하는 카드뉴스.",
+      "moods": [
+        "산뜻한",
+        "여백",
+        "파스텔"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-fresh.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/fresh.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/xhs-images-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images로 내 주제의 한국어 자료를 만들어줘. '산뜻한 카드' 예시의 가볍고 깨끗한 색상과 여백으로 읽기 쉽게 정리하는 카드뉴스 느낌을 적용해줘. 한 장에 핵심 하나씩 나누고 시리즈의 색·캐릭터·문구 위계를 유지해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-kawaii",
+      "skillId": "baoyu-infographic",
+      "titleKo": "파스텔 귀여움",
+      "description": "큰 눈과 단순한 표정, 파스텔 색상을 쓰는 귀여운 설명 그림.",
+      "moods": [
+        "귀여운",
+        "파스텔",
+        "만화풍"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-kawaii.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/kawaii.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '파스텔 귀여움' 예시의 큰 눈과 단순한 표정, 파스텔 색상을 쓰는 귀여운 설명 그림 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-chalkboard",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "분필 표지",
+      "description": "칠판 바탕과 분필 질감으로 교육 주제를 보여주는 표지.",
+      "moods": [
+        "칠판",
+        "손그림",
+        "교육"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-chalkboard.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/chalkboard.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '분필 표지' 예시의 칠판 바탕과 분필 질감으로 교육 주제를 보여주는 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "editorial-s4-minimal-type",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "큰 글자 중심",
+      "description": "단색 파스텔 바탕과 크고 절제된 글자로 주제를 전달하는 표지.",
+      "moods": [
+        "타이포",
+        "미니멀",
+        "파스텔"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s4-minimal-type.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s4-minimal-type.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#效果示例",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 내 주제의 한국어 표지를 만들어줘. S4 minimal-type 방향과 내가 고른 분위기를 유지해줘. 콘텐츠 모드·문구·비율은 내 사용처에 맞춰 확인하고 코덱스 기본 이미지 도구로 만들어줘.",
+      "previewKind": "제작자 공개 테스트 출력",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "epic-tallest-buildings",
+      "skillId": "epic-infographics",
+      "titleKo": "가장 높은 건물",
+      "description": "청사진 스타일로 건물들의 높이를 비교한 인포그래픽.",
+      "moods": [
+        "설계도",
+        "건축",
+        "비교"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-tallest-buildings.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/tallest-buildings/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/tallest-buildings",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. blueprint 방향의 청사진 스타일로 건물들의 높이를 비교한 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1273,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-dramatic",
+      "skillId": "baoyu-comic",
+      "titleKo": "극적인 만화",
+      "description": "강한 명암과 긴장감 있는 표정·장면으로 구성하는 만화.",
+      "moods": [
+        "극적인",
+        "대담한",
+        "만화풍"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-dramatic.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/dramatic.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '극적인 만화' 예시의 강한 명암과 긴장감 있는 표정·장면으로 구성하는 만화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "svg-layer-stack",
+      "skillId": "svg-infographic",
+      "titleKo": "플랫폼 역량은 층으로 쌓인다",
+      "description": "플랫폼 stack, runtime layer, capability model처럼 아래 계층 위에 쌓이거나 아래 계층을 추상화하는 구조에 사용합니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-layer-stack.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/layer-stack/layer-stack.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 플랫폼 역량은 층으로 쌓인다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 1160
+    },
+    {
+      "id": "baoyu-article-illustrator-elegant",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "우아한 삽화",
+      "description": "절제된 형태와 정돈된 색으로 생각을 보여주는 삽화.",
+      "moods": [
+        "우아한",
+        "차분한",
+        "미니멀"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-elegant.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/elegant.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/article-illustrator-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator로 내 주제의 한국어 자료를 만들어줘. '우아한 삽화' 예시의 절제된 형태와 정돈된 색으로 생각을 보여주는 삽화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "baoyu-xhs-images-warm",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "따뜻한 카드",
+      "description": "따뜻한 색과 편안한 손그림으로 이야기를 전하는 카드뉴스.",
+      "moods": [
+        "따뜻한",
+        "손그림",
+        "편안한"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-warm.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/warm.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/xhs-images-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images로 내 주제의 한국어 자료를 만들어줘. '따뜻한 카드' 예시의 따뜻한 색과 편안한 손그림으로 이야기를 전하는 카드뉴스 느낌을 적용해줘. 한 장에 핵심 하나씩 나누고 시리즈의 색·캐릭터·문구 위계를 유지해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-storybook-watercolor",
+      "skillId": "baoyu-infographic",
+      "titleKo": "동화 수채화",
+      "description": "부드러운 물감 번짐과 동화책 같은 장면으로 설명하는 인포그래픽.",
+      "moods": [
+        "수채화",
+        "동화",
+        "부드러운"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-storybook-watercolor.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/storybook-watercolor.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '동화 수채화' 예시의 부드러운 물감 번짐과 동화책 같은 장면으로 설명하는 인포그래픽 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-elegant",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "절제된 우아함",
+      "description": "정돈된 여백과 세련된 색으로 구성하는 차분한 표지.",
+      "moods": [
+        "우아한",
+        "미니멀",
+        "차분한"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-elegant.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/elegant.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '절제된 우아함' 예시의 정돈된 여백과 세련된 색으로 구성하는 차분한 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "editorial-s5-utility-cards",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "기능 카드와 아이콘",
+      "description": "분위기 있는 바탕 위에 선명한 흰색 카드·아이콘을 배치하는 표지.",
+      "moods": [
+        "인터페이스",
+        "카드",
+        "선명한"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s5-utility-cards.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s5-utility-cards.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#效果示例",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 내 주제의 한국어 표지를 만들어줘. S5 utility-cards 방향과 내가 고른 분위기를 유지해줘. 콘텐츠 모드·문구·비율은 내 사용처에 맞춰 확인하고 코덱스 기본 이미지 도구로 만들어줘.",
+      "previewKind": "제작자 공개 테스트 출력",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "epic-launch-funnel",
+      "skillId": "epic-infographics",
+      "titleKo": "가입 전환 퍼널",
+      "description": "극장 같은 어두운 공간과 빛으로 가입 과정의 전환을 보여주는 인포그래픽.",
+      "moods": [
+        "어두운",
+        "유리",
+        "데이터"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-launch-funnel.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/launch-funnel/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/launch-funnel",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. dark-glass 방향의 극장 같은 어두운 공간과 빛으로 가입 과정의 전환을 보여주는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-ohmsha",
+      "skillId": "baoyu-comic",
+      "titleKo": "학습 만화",
+      "description": "캐릭터와 시각적 비유로 개념을 풀어내는 일본 학습 만화 느낌.",
+      "moods": [
+        "교육",
+        "만화풍",
+        "비유"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-ohmsha.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/ohmsha.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '학습 만화' 예시의 캐릭터와 시각적 비유로 개념을 풀어내는 일본 학습 만화 느낌 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "svg-nested-scope",
+      "skillId": "svg-infographic",
+      "titleKo": "신뢰 경계는 안쪽일수록 좁다",
+      "description": "trust zone, scope ring, platform → app → feature처럼 안쪽 범위가 바깥 범위에 포함되는 관계에 사용합니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-nested-scope.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/nested-scope/nested-scope.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 신뢰 경계는 안쪽일수록 좁다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 880
+    },
+    {
+      "id": "baoyu-article-illustrator-warm",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "따뜻한 삽화",
+      "description": "친근한 인물과 따뜻한 색으로 글의 이야기를 돕는 삽화.",
+      "moods": [
+        "따뜻한",
+        "친근한",
+        "이야기"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-warm.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/warm.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/article-illustrator-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator로 내 주제의 한국어 자료를 만들어줘. '따뜻한 삽화' 예시의 친근한 인물과 따뜻한 색으로 글의 이야기를 돕는 삽화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "baoyu-xhs-images-retro",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "레트로 카드",
+      "description": "오래된 인쇄물과 복고 색감을 사용한 카드뉴스.",
+      "moods": [
+        "레트로",
+        "빈티지",
+        "인쇄"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-retro.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/retro.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/xhs-images-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images로 내 주제의 한국어 자료를 만들어줘. '레트로 카드' 예시의 오래된 인쇄물과 복고 색감을 사용한 카드뉴스 느낌을 적용해줘. 한 장에 핵심 하나씩 나누고 시리즈의 색·캐릭터·문구 위계를 유지해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-chalkboard",
+      "skillId": "baoyu-infographic",
+      "titleKo": "칠판 분필",
+      "description": "어두운 칠판 위에 색 분필로 도형과 설명을 그린 교육 그래픽.",
+      "moods": [
+        "칠판",
+        "손그림",
+        "교육"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-chalkboard.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/chalkboard.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '칠판 분필' 예시의 어두운 칠판 위에 색 분필로 도형과 설명을 그린 교육 그래픽 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-fantasy-animation",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "판타지 애니메이션",
+      "description": "서사적인 배경과 애니메이션 같은 장면을 사용하는 표지.",
+      "moods": [
+        "판타지",
+        "애니메이션",
+        "이야기"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-fantasy-animation.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/fantasy-animation.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '판타지 애니메이션' 예시의 서사적인 배경과 애니메이션 같은 장면을 사용하는 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "editorial-s6-brand-lockup",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "브랜드 공동 발표",
+      "description": "절제된 질감과 가운데 브랜드 표시로 협업을 알리는 표지.",
+      "moods": [
+        "브랜드",
+        "미니멀",
+        "차분한"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s6-brand-lockup.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s6-brand-lockup.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#效果示例",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 내 주제의 한국어 표지를 만들어줘. S6 brand-lockup 방향과 내가 고른 분위기를 유지해줘. 콘텐츠 모드·문구·비율은 내 사용처에 맞춰 확인하고 코덱스 기본 이미지 도구로 만들어줘.",
+      "previewKind": "제작자 공개 테스트 출력",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "epic-sleep",
+      "skillId": "epic-infographics",
+      "titleKo": "수면 이야기",
+      "description": "잡지 기사 같은 큰 서체와 정보 요소로 수면을 설명하는 인포그래픽.",
+      "moods": [
+        "에디토리얼",
+        "타이포",
+        "교육"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-sleep.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/sleep/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/sleep",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. editorial 방향의 잡지 기사 같은 큰 서체와 정보 요소로 수면을 설명하는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1012,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-realistic",
+      "skillId": "baoyu-comic",
+      "titleKo": "실사 비율 만화",
+      "description": "사실적인 인체 비율과 디지털 페인팅을 쓰는 만화.",
+      "moods": [
+        "사실적인",
+        "페인팅",
+        "만화풍"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-realistic.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/realistic.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '실사 비율 만화' 예시의 사실적인 인체 비율과 디지털 페인팅을 쓰는 만화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "svg-process-flow",
+      "skillId": "svg-infographic",
+      "titleKo": "배포는 검증을 지나 반영된다",
+      "description": "process, pipeline, data flow, review loop처럼 순서가 있는 단계나 handoff에 사용합니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-process-flow.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/process-flow/process-flow.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 배포는 검증을 지나 반영된다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 1256
+    },
+    {
+      "id": "baoyu-article-illustrator-minimal",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "미니멀 삽화",
+      "description": "적은 요소와 넓은 여백으로 글의 핵심만 드러내는 삽화.",
+      "moods": [
+        "미니멀",
+        "여백",
+        "차분한"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-minimal.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/minimal.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/article-illustrator-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator로 내 주제의 한국어 자료를 만들어줘. '미니멀 삽화' 예시의 적은 요소와 넓은 여백으로 글의 핵심만 드러내는 삽화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "baoyu-xhs-images-pop",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "팝아트 카드",
+      "description": "강한 대비와 만화적 장식으로 시선을 모으는 카드뉴스.",
+      "moods": [
+        "팝아트",
+        "대담한",
+        "만화풍"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-pop.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/pop.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/xhs-images-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images로 내 주제의 한국어 자료를 만들어줘. '팝아트 카드' 예시의 강한 대비와 만화적 장식으로 시선을 모으는 카드뉴스 느낌을 적용해줘. 한 장에 핵심 하나씩 나누고 시리즈의 색·캐릭터·문구 위계를 유지해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-cyberpunk-neon",
+      "skillId": "baoyu-infographic",
+      "titleKo": "사이버펑크 네온",
+      "description": "어두운 공간과 밝은 네온 선을 사용하는 미래적인 설명 그래픽.",
+      "moods": [
+        "네온",
+        "어두운",
+        "미래적인"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-cyberpunk-neon.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/cyberpunk-neon.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '사이버펑크 네온' 예시의 어두운 공간과 밝은 네온 선을 사용하는 미래적인 설명 그래픽 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-pixel-art",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "픽셀 표지",
+      "description": "작은 픽셀과 레트로 게임 같은 형태로 만드는 표지.",
+      "moods": [
+        "픽셀",
+        "레트로",
+        "게임"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-pixel-art.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/pixel-art.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '픽셀 표지' 예시의 작은 픽셀과 레트로 게임 같은 형태로 만드는 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "editorial-s7-product-ui",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "제품 화면 연출",
+      "description": "실제 제품 인터페이스와 공간감을 함께 보여주는 발표 표지.",
+      "moods": [
+        "인터페이스",
+        "제품",
+        "에디토리얼"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s7-product-ui.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s7-product-ui.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#效果示例",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 내 주제의 한국어 표지를 만들어줘. S7 product-ui 방향과 내가 고른 분위기를 유지해줘. 콘텐츠 모드·문구·비율은 내 사용처에 맞춰 확인하고 코덱스 기본 이미지 도구로 만들어줘.",
+      "previewKind": "제작자 공개 테스트 출력",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "epic-pizza-anatomy",
+      "skillId": "epic-infographics",
+      "titleKo": "피자의 구성",
+      "description": "손그림 단면과 재료 표시로 피자의 구조를 설명하는 인포그래픽.",
+      "moods": [
+        "손그림",
+        "음식",
+        "단면"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-pizza-anatomy.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/pizza-anatomy/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/pizza-anatomy",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. hand-drawn 방향의 손그림 단면과 재료 표시로 피자의 구조를 설명하는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-sepia",
+      "skillId": "baoyu-comic",
+      "titleKo": "세피아 회고 만화",
+      "description": "따뜻한 갈색과 오래된 종이 분위기로 회고를 전하는 만화.",
+      "moods": [
+        "세피아",
+        "빈티지",
+        "회고"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-sepia.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/sepia.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '세피아 회고 만화' 예시의 따뜻한 갈색과 오래된 종이 분위기로 회고를 전하는 만화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "svg-roadmap-timeline",
+      "skillId": "svg-infographic",
+      "titleKo": "롤아웃은 단계로 진행한다",
+      "description": "제품 단계, milestone, rollout wave처럼 시간이나 phase를 보여 줄 때 사용합니다. 간격은 균등하며 실제 기간 비율을 주장하지 않습니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-roadmap-timeline.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/roadmap-timeline/roadmap-timeline.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 롤아웃은 단계로 진행한다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1360,
+      "height": 638
+    },
+    {
+      "id": "baoyu-article-illustrator-scientific",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "과학 설명 삽화",
+      "description": "정밀한 단면과 라벨로 현상과 작동 원리를 보여주는 삽화.",
+      "moods": [
+        "과학",
+        "정밀한",
+        "교육"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-scientific.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/scientific.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/article-illustrator-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator로 내 주제의 한국어 자료를 만들어줘. '과학 설명 삽화' 예시의 정밀한 단면과 라벨로 현상과 작동 원리를 보여주는 삽화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1408,
+      "height": 768
+    },
+    {
+      "id": "baoyu-xhs-images-chalkboard",
+      "skillId": "baoyu-xhs-images",
+      "titleKo": "칠판 카드",
+      "description": "분필 손글씨와 칠판 도형으로 지식을 정리하는 카드뉴스.",
+      "moods": [
+        "칠판",
+        "교육",
+        "손그림"
+      ],
+      "useCases": [
+        "카드뉴스",
+        "캐러셀",
+        "인스타그램 캐러셀",
+        "지식 요약",
+        "체크리스트",
+        "튜토리얼"
+      ],
+      "image": "assets/image-skills/baoyu-xhs-images-chalkboard.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/chalkboard.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/xhs-images-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-xhs-images로 내 주제의 한국어 자료를 만들어줘. '칠판 카드' 예시의 분필 손글씨와 칠판 도형으로 지식을 정리하는 카드뉴스 느낌을 적용해줘. 한 장에 핵심 하나씩 나누고 시리즈의 색·캐릭터·문구 위계를 유지해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-bold-graphic",
+      "skillId": "baoyu-infographic",
+      "titleKo": "강한 만화 그래픽",
+      "description": "하프톤 점과 굵은 윤곽선, 강한 명암을 쓰는 만화형 인포그래픽.",
+      "moods": [
+        "팝아트",
+        "대담한",
+        "만화풍"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-bold-graphic.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/bold-graphic.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '강한 만화 그래픽' 예시의 하프톤 점과 굵은 윤곽선, 강한 명암을 쓰는 만화형 인포그래픽 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-retro",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "복고 인쇄 표지",
+      "description": "복고 팔레트와 인쇄 질감을 강조하는 표지.",
+      "moods": [
+        "레트로",
+        "인쇄",
+        "빈티지"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-retro.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/retro.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '복고 인쇄 표지' 예시의 복고 팔레트와 인쇄 질감을 강조하는 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "editorial-s9-signal-poster",
+      "skillId": "openai-editorial-cover",
+      "titleKo": "사진과 강한 제목",
+      "description": "강한 사진·에너지 질감과 짧은 중앙 제목을 결합한 포스터.",
+      "moods": [
+        "사진",
+        "대담한",
+        "타이포"
+      ],
+      "useCases": [
+        "표지",
+        "썸네일",
+        "제품 발표",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/editorial-s9-signal-poster.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Niall-Young/openai-cover-skill/master/docs/images/styles/s9-signal-poster.jpg",
+      "sourcePage": "https://github.com/Niall-Young/openai-cover-skill#效果示例",
+      "credit": "Niall-Young / openai-cover-skill",
+      "exampleRequestKo": "openai-editorial-cover로 내 주제의 한국어 표지를 만들어줘. S9 signal-poster 방향과 내가 고른 분위기를 유지해줘. 콘텐츠 모드·문구·비율은 내 사용처에 맞춰 확인하고 코덱스 기본 이미지 도구로 만들어줘.",
+      "previewKind": "제작자 공개 테스트 출력",
+      "licenseUrl": "https://github.com/Niall-Young/openai-cover-skill/blob/master/LICENSE",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "epic-honeybee-economy",
+      "skillId": "epic-infographics",
+      "titleKo": "꿀벌의 경제",
+      "description": "복고 인쇄 질감과 도해로 꿀벌의 역할을 설명하는 인포그래픽.",
+      "moods": [
+        "레트로",
+        "인쇄",
+        "자연"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-honeybee-economy.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/honeybee-economy/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/honeybee-economy",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. retro-print 방향의 복고 인쇄 질감과 도해로 꿀벌의 역할을 설명하는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1273,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-shoujo",
+      "skillId": "baoyu-comic",
+      "titleKo": "순정 만화",
+      "description": "섬세한 눈과 부드러운 장식으로 감정을 드러내는 순정 만화 느낌.",
+      "moods": [
+        "순정 만화",
+        "부드러운",
+        "낭만적인"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-shoujo.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/shoujo.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '순정 만화' 예시의 섬세한 눈과 부드러운 장식으로 감정을 드러내는 순정 만화 느낌 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "svg-topology-component",
+      "skillId": "svg-infographic",
+      "titleKo": "요청은 서비스까지 한눈에 흐른다",
+      "description": "request path, cloud·network zone, system boundary가 있는 service architecture처럼 시스템·component와 그 연결을 보여 줄 때 사용합니다.",
+      "moods": [
+        "한국어",
+        "미니멀",
+        "구조형"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "업무 흐름",
+        "교육 자료",
+        "비교표"
+      ],
+      "image": "assets/image-skills/svg-topology-component.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/kyungseo/skillstead/main/examples/svg-infographic/typepacks/topology-component/topology-component.ko.png",
+      "sourcePage": "https://github.com/kyungseo/skillstead",
+      "credit": "kyungseo/skillstead",
+      "previewKind": "제작자 공개 한국어 렌더 예제",
+      "licenseUrl": "https://github.com/kyungseo/skillstead/blob/main/LICENSE",
+      "exampleRequestKo": "svg-infographic 지침으로 선택한 요청은 서비스까지 한눈에 흐른다 방향을 내 주제에 적용해줘. 느낌: 한국어, 미니멀, 구조형. 선택한 주제와 비율을 우선하고 이미지·문구를 새로 구성해줘.",
+      "width": 1800,
+      "height": 1012
+    },
+    {
+      "id": "baoyu-article-illustrator-sketch-notes",
+      "skillId": "baoyu-article-illustrator",
+      "titleKo": "스케치 노트 삽화",
+      "description": "손으로 메모한 글자와 작은 도형으로 개념을 정리하는 삽화.",
+      "moods": [
+        "노트 필기",
+        "손그림",
+        "교육"
+      ],
+      "useCases": [
+        "블로그 삽화",
+        "뉴스레터",
+        "교육 원고",
+        "설명 자료",
+        "비교 콘텐츠"
+      ],
+      "image": "assets/image-skills/baoyu-article-illustrator-sketch-notes.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/article-illustrator-styles/sketch-notes.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/article-illustrator-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-article-illustrator로 내 주제의 한국어 자료를 만들어줘. '스케치 노트 삽화' 예시의 손으로 메모한 글자와 작은 도형으로 개념을 정리하는 삽화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-infographic-aged-academia",
+      "skillId": "baoyu-infographic",
+      "titleKo": "빈티지 과학 노트",
+      "description": "세피아 종이와 오래된 과학 삽화처럼 섬세한 스케치를 쓰는 설명 그림.",
+      "moods": [
+        "빈티지",
+        "과학",
+        "세피아"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-aged-academia.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/aged-academia.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '빈티지 과학 노트' 예시의 세피아 종이와 오래된 과학 삽화처럼 섬세한 스케치를 쓰는 설명 그림 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-cover-image-watercolor",
+      "skillId": "baoyu-cover-image",
+      "titleKo": "수채화 표지",
+      "description": "물감 번짐과 자연스러운 색 변화로 분위기를 만드는 표지.",
+      "moods": [
+        "수채화",
+        "부드러운",
+        "따뜻한"
+      ],
+      "useCases": [
+        "썸네일",
+        "기사 표지",
+        "뉴스레터 표지",
+        "브랜드 배너",
+        "대표 이미지"
+      ],
+      "image": "assets/image-skills/baoyu-cover-image-watercolor.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/cover-image-styles/watercolor.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/cover-image-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-cover-image로 내 주제의 한국어 자료를 만들어줘. '수채화 표지' 예시의 물감 번짐과 자연스러운 색 변화로 분위기를 만드는 표지 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 1584,
+      "height": 672
+    },
+    {
+      "id": "epic-attention-spotlight",
+      "skillId": "epic-infographics",
+      "titleKo": "좁아지는 주목",
+      "description": "무대 조명과 정보 비율을 결합해 주목의 변화를 설명하는 인포그래픽.",
+      "moods": [
+        "어두운",
+        "시네마틱",
+        "데이터"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-attention-spotlight.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/attention-spotlight/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/attention-spotlight",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. dark-glass 방향의 무대 조명과 정보 비율을 결합해 주목의 변화를 설명하는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1012,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-vibrant",
+      "skillId": "baoyu-comic",
+      "titleKo": "생동감 있는 만화",
+      "description": "선명한 색과 활기찬 움직임을 강조하는 만화.",
+      "moods": [
+        "생동감",
+        "선명한",
+        "만화풍"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-vibrant.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/vibrant.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '생동감 있는 만화' 예시의 선명한 색과 활기찬 움직임을 강조하는 만화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-corporate-memphis",
+      "skillId": "baoyu-infographic",
+      "titleKo": "밝은 플랫 일러스트",
+      "description": "평면 인물과 선명한 색면으로 구성하는 업무·브랜드 설명 그림.",
+      "moods": [
+        "플랫",
+        "밝은",
+        "업무"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-corporate-memphis.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/corporate-memphis.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '밝은 플랫 일러스트' 예시의 평면 인물과 선명한 색면으로 구성하는 업무·브랜드 설명 그림 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "epic-remote-vs-office-worlds",
+      "skillId": "epic-infographics",
+      "titleKo": "두 개의 업무 세계",
+      "description": "작은 입체 공간으로 원격근무와 사무실을 비교하는 인포그래픽.",
+      "moods": [
+        "아이소메트릭",
+        "입체적인",
+        "업무"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-remote-vs-office-worlds.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/remote-vs-office-worlds/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/remote-vs-office-worlds",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. isometric-world 방향의 작은 입체 공간으로 원격근무와 사무실을 비교하는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1800,
+      "height": 1012
+    },
+    {
+      "id": "baoyu-comic-style-warm",
+      "skillId": "baoyu-comic",
+      "titleKo": "따뜻한 이야기 만화",
+      "description": "편안한 색과 친근한 인물로 사람의 이야기를 전하는 만화.",
+      "moods": [
+        "따뜻한",
+        "이야기",
+        "친근한"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-warm.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/warm.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '따뜻한 이야기 만화' 예시의 편안한 색과 친근한 인물로 사람의 이야기를 전하는 만화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-pixel-art",
+      "skillId": "baoyu-infographic",
+      "titleKo": "레트로 픽셀",
+      "description": "8비트 픽셀과 게임 요소로 지식을 설명하는 그래픽.",
+      "moods": [
+        "픽셀",
+        "레트로",
+        "게임"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-pixel-art.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/pixel-art.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '레트로 픽셀' 예시의 8비트 픽셀과 게임 요소로 지식을 설명하는 그래픽 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "epic-web-history-road",
+      "skillId": "epic-infographics",
+      "titleKo": "인터넷의 역사 길",
+      "description": "미니어처 길과 장소를 따라 인터넷의 흐름을 보여주는 인포그래픽.",
+      "moods": [
+        "아이소메트릭",
+        "역사",
+        "로드맵"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-web-history-road.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/web-history-road/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/web-history-road",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. isometric-world 방향의 미니어처 길과 장소를 따라 인터넷의 흐름을 보여주는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1012,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-style-wuxia",
+      "skillId": "baoyu-comic",
+      "titleKo": "수묵 무협 만화",
+      "description": "수묵 붓선과 동작, 기운의 표현을 사용한 무협풍 만화.",
+      "moods": [
+        "수묵화",
+        "액션",
+        "무협"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-style-wuxia.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-styles/wuxia.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '수묵 무협 만화' 예시의 수묵 붓선과 동작, 기운의 표현을 사용한 무협풍 만화 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘. 예시 이름이 최신 옵션과 다르면 시각적 특징을 최신 스타일·팔레트·구도로 풀어 적용해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": true,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-ui-wireframe",
+      "skillId": "baoyu-infographic",
+      "titleKo": "화면 설계 스케치",
+      "description": "회색 박스와 인터페이스 구조로 정보 관계를 보여주는 와이어프레임.",
+      "moods": [
+        "와이어프레임",
+        "미니멀",
+        "인터페이스"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-ui-wireframe.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/ui-wireframe.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '화면 설계 스케치' 예시의 회색 박스와 인터페이스 구조로 정보 관계를 보여주는 와이어프레임 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "epic-wind-turbine",
+      "skillId": "epic-infographics",
+      "titleKo": "풍력 터빈의 내부",
+      "description": "기계의 단면과 확대 도해로 작동 원리를 설명하는 인포그래픽.",
+      "moods": [
+        "단면",
+        "기술적인",
+        "교육"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "데이터 설명",
+        "교육 자료",
+        "포스터",
+        "움직이는 그래픽"
+      ],
+      "image": "assets/image-skills/epic-wind-turbine.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/OrRon/EpicInfographics/main/examples/wind-turbine/infographic.png",
+      "sourcePage": "https://github.com/OrRon/EpicInfographics/tree/main/examples/wind-turbine",
+      "credit": "OrRon / EpicInfographics",
+      "exampleRequestKo": "epic-infographics로 제공한 내용만 사용해 한국어 인포그래픽을 만들어줘. cutaway 방향의 기계의 단면과 확대 도해로 작동 원리를 설명하는 인포그래픽 느낌을 적용해줘. PNG와 편집 가능한 HTML을 남기고 내 수치를 임의로 만들지 마.",
+      "previewKind": "제작자 공개 스킬 출력",
+      "licenseUrl": "https://github.com/OrRon/EpicInfographics/blob/main/LICENSE",
+      "width": 1273,
+      "height": 1800
+    },
+    {
+      "id": "baoyu-comic-dense",
+      "skillId": "baoyu-comic",
+      "titleKo": "촘촘한 컷 구성",
+      "description": "한 페이지에 6~9개 컷을 배치해 복잡한 과정과 세부 설명을 담는 구성.",
+      "moods": [
+        "만화풍",
+        "정보가 많은",
+        "교육"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-dense.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/dense.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-layouts",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '촘촘한 컷 구성' 예시의 한 페이지에 6~9개 컷을 배치해 복잡한 과정과 세부 설명을 담는 구성 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 레이아웃 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-subway-map",
+      "skillId": "baoyu-infographic",
+      "titleKo": "지하철 노선도",
+      "description": "여러 색의 노선과 역을 이용해 과정과 관계를 정리하는 도식.",
+      "moods": [
+        "노선도",
+        "관계도",
+        "선명한"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-subway-map.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/subway-map.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '지하철 노선도' 예시의 여러 색의 노선과 역을 이용해 과정과 관계를 정리하는 도식 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-comic-splash",
+      "skillId": "baoyu-comic",
+      "titleKo": "큰 장면 중심",
+      "description": "한두 개의 큰 컷으로 전환점과 결정적인 순간을 강조하는 구성.",
+      "moods": [
+        "만화풍",
+        "극적인",
+        "큰 장면"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-splash.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/splash.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-layouts",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '큰 장면 중심' 예시의 한두 개의 큰 컷으로 전환점과 결정적인 순간을 강조하는 구성 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 레이아웃 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-ikea-manual",
+      "skillId": "baoyu-infographic",
+      "titleKo": "조립 설명서",
+      "description": "최소한의 선화와 단계 번호로 과정을 설명하는 조립 매뉴얼풍.",
+      "moods": [
+        "선화",
+        "미니멀",
+        "설명서"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-ikea-manual.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/ikea-manual.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '조립 설명서' 예시의 최소한의 선화와 단계 번호로 과정을 설명하는 조립 매뉴얼풍 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-comic-mixed",
+      "skillId": "baoyu-comic",
+      "titleKo": "크기가 섞인 컷",
+      "description": "여러 크기의 컷을 섞어 감정과 사건의 리듬을 조절하는 구성.",
+      "moods": [
+        "만화풍",
+        "이야기",
+        "리듬"
+      ],
+      "useCases": [
+        "웹툰",
+        "교육 만화",
+        "브랜드 이야기",
+        "사용법 설명",
+        "인물 이야기"
+      ],
+      "image": "assets/image-skills/baoyu-comic-mixed.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/comic-layouts/mixed.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/comic-layouts",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-comic로 내 주제의 한국어 자료를 만들어줘. '크기가 섞인 컷' 예시의 여러 크기의 컷을 섞어 감정과 사건의 리듬을 조절하는 구성 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 레이아웃 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "id": "baoyu-infographic-knolling",
+      "skillId": "baoyu-infographic",
+      "titleKo": "정돈된 탑뷰",
+      "description": "물건들을 위에서 내려다보며 정렬한 평면 배치로 개념을 설명하는 구성.",
+      "moods": [
+        "탑뷰",
+        "정돈된",
+        "사물"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-knolling.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/knolling.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '정돈된 탑뷰' 예시의 물건들을 위에서 내려다보며 정렬한 평면 배치로 개념을 설명하는 구성 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "id": "baoyu-infographic-lego-brick",
+      "skillId": "baoyu-infographic",
+      "titleKo": "장난감 블록",
+      "description": "블록과 작은 장난감 구조물을 조립한 듯한 입체 설명 그림.",
+      "moods": [
+        "블록",
+        "입체적인",
+        "귀여운"
+      ],
+      "useCases": [
+        "인포그래픽",
+        "개념 설명",
+        "비교표",
+        "교육 자료",
+        "업무 흐름"
+      ],
+      "image": "assets/image-skills/baoyu-infographic-lego-brick.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/infographic-styles/lego-brick.webp",
+      "sourcePage": "https://github.com/JimLiu/baoyu-skills/tree/main/screenshots/infographic-styles",
+      "credit": "JimLiu / baoyu-skills",
+      "exampleRequestKo": "baoyu-infographic로 내 주제의 한국어 자료를 만들어줘. '장난감 블록' 예시의 블록과 작은 장난감 구조물을 조립한 듯한 입체 설명 그림 느낌을 적용해줘. 원고와 정확한 문구, 비율은 내 작업에 맞춰 확인해줘. 코덱스 기본 이미지 도구를 사용하고 선택한 화풍을 유지해줘.",
+      "previewKind": "제작자 공개 스타일 참고",
+      "licenseUrl": "https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE",
+      "legacyPreview": false,
+      "width": 1376,
+      "height": 768
+    }
+  ]
+}
