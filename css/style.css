@@ -63,3 +63,5 @@ main:focus { outline: none; }
 .footer-links {max-width:1220px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--ink-muted);}
 .footer-wordmark {max-width:1220px;margin:24px auto 0;font-size:clamp(24px,5vw,64px);font-weight:600;word-break:keep-all;}
 @media(max-width:640px){:root{--gutter:16px}.nav-logo{font-size:16px}.footer-links-right{width:100%}}
+
+.nav-links{display:flex;align-items:center;gap:24px;}

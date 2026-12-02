@@ -1,0 +1,2071 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-02",
+  "inventoryBasis": "설치 파일 확인. 현재 채팅 노출·계정 연결·실행 성공을 의미하지 않습니다.",
+  "categories": [
+    {
+      "id": "marketing",
+      "title": "마케팅·영업",
+      "description": "광고 카피, 캠페인, 고객 제안",
+      "examples": "광고·카드뉴스·제안"
+    },
+    {
+      "id": "design",
+      "title": "이미지·디자인",
+      "description": "이미지, 로고, 편집 가능한 디자인",
+      "examples": "사진·로고·브랜딩"
+    },
+    {
+      "id": "media",
+      "title": "영상·오디오",
+      "description": "숏폼, 스토리보드, 더빙과 음악",
+      "examples": "숏폼·영상·더빙"
+    },
+    {
+      "id": "documents",
+      "title": "문서·발표·데이터",
+      "description": "문서, 발표자료, 표와 차트",
+      "examples": "문서·발표·스프레드시트"
+    },
+    {
+      "id": "knowledge",
+      "title": "지식·리서치",
+      "description": "조사, 위키, 다이어그램과 지식 정리",
+      "examples": "조사·위키·시각화"
+    },
+    {
+      "id": "automation",
+      "title": "업무·자동화",
+      "description": "반복 업무, 일정, 파일과 업무 흐름",
+      "examples": "일정·반복 업무·운영"
+    },
+    {
+      "id": "web",
+      "title": "웹·UI",
+      "description": "웹사이트, 화면 구현과 디자인 연결",
+      "examples": "사이트·랜딩·UI"
+    },
+    {
+      "id": "mobile",
+      "title": "모바일·앱",
+      "description": "Expo, Android와 네이티브 앱",
+      "examples": "Expo·Android·iOS"
+    },
+    {
+      "id": "backend",
+      "title": "서버·데이터베이스",
+      "description": "데이터 저장, 인증과 서버 기능",
+      "examples": "Supabase·DB·인증"
+    },
+    {
+      "id": "security",
+      "title": "보안·검토",
+      "description": "취약점, 권한, 보안 정책과 검증",
+      "examples": "보안 검사·위험 검토"
+    },
+    {
+      "id": "development",
+      "title": "개발·품질",
+      "description": "코드 검토, 테스트와 개발 도구",
+      "examples": "테스트·오류 수정·코드 리뷰"
+    },
+    {
+      "id": "skills",
+      "title": "AI·스킬 관리",
+      "description": "스킬, 플러그인과 AI 도구 활용",
+      "examples": "스킬·에이전트·AI 연동"
+    }
+  ],
+  "skills": [
+    {
+      "id": "installed:canva-social-media-campaign",
+      "name": "canva-social-media-campaign",
+      "title": "Canva SNS 캠페인",
+      "category": "marketing",
+      "summary": "브랜드 자료를 바탕으로 여러 게시물이 연결된 캠페인을 만듭니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-product-ad",
+      "name": "canva-product-ad",
+      "title": "Canva 상품 광고",
+      "category": "marketing",
+      "summary": "보유한 상품 이미지와 제품 정보로 편집 가능한 광고를 만듭니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-thumbnail-maker",
+      "name": "canva-thumbnail-maker",
+      "title": "Canva 유튜브 썸네일",
+      "category": "marketing",
+      "summary": "영상·스틸과 레퍼런스로 편집 가능한 썸네일을 만듭니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-instagram-post",
+      "name": "canva-instagram-post",
+      "title": "Canva 인스타·카드뉴스",
+      "category": "marketing",
+      "summary": "편집 가능한 인스타 게시물·스토리·캐러셀을 만듭니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ad-campaign",
+      "name": "ad-campaign",
+      "title": "Magnific 광고 캠페인 이미지",
+      "category": "marketing",
+      "summary": "브랜드 기준에 맞춰 광고·포스터·배너의 여러 규격을 만듭니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-plan-marketing-campaigns",
+      "name": "notion-plan-marketing-campaigns",
+      "title": "Notion 마케팅 운영",
+      "category": "marketing",
+      "summary": "캠페인 브리프·콘텐츠 아이디어와 제작 일정을 정리합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-resize-for-social-media",
+      "name": "canva-resize-for-social-media",
+      "title": "SNS 규격별 디자인 변환",
+      "category": "marketing",
+      "summary": "기존 디자인을 여러 SNS의 크기와 배치에 맞게 바꿉니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ad-creative",
+      "name": "ad-creative",
+      "title": "광고 카피·소재 판단",
+      "category": "marketing",
+      "summary": "광고 제목·본문·후킹 문구를 만들고 어떤 소재를 쓸지 비교합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:qnbang-benchmark",
+      "name": "qnbang-benchmark",
+      "title": "국내 인스타 소재 벤치마킹",
+      "category": "marketing",
+      "summary": "한국어 광고·캐러셀·릴스의 실제 사례를 비교하고 기준 소재를 고릅니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:remix-graphic-ad-from-reference",
+      "name": "remix-graphic-ad-from-reference",
+      "title": "기준 광고 리믹스",
+      "category": "marketing",
+      "summary": "실제 기준 소재의 구조를 따라 상품·브랜드·확인된 문구를 치환합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:qnbang-sales",
+      "name": "qnbang-sales",
+      "title": "대행 영업·제안 준비",
+      "category": "marketing",
+      "summary": "고객 후보를 조사하고 맞춤 제안과 후속 연락을 준비합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-market-trends-report",
+      "name": "artifact-template-market-trends-report",
+      "title": "시장 동향 발표 템플릿",
+      "category": "marketing",
+      "summary": "시장·산업 변화와 시사점을 발표자료로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-sales-pipeline",
+      "name": "artifact-template-sales-pipeline",
+      "title": "영업 파이프라인 템플릿",
+      "category": "marketing",
+      "summary": "영업 기회·단계·담당·금액과 확률을 표로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:video-ad",
+      "name": "video-ad",
+      "title": "짧은 영상 광고",
+      "category": "marketing",
+      "summary": "상품 설명과 레퍼런스를 바탕으로 숏폼·UGC형 영상 광고를 만듭니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-implement-feedback",
+      "name": "canva-implement-feedback",
+      "title": "Canva 검토 의견 반영",
+      "category": "design",
+      "summary": "디자인 댓글의 수정 요청을 확인하고 명확한 내용을 반영합니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-edit-design",
+      "name": "canva-edit-design",
+      "title": "Canva 디자인 수정",
+      "category": "design",
+      "summary": "기존 디자인의 문구·이미지·영상·배치를 수정합니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-design-feedback",
+      "name": "canva-design-feedback",
+      "title": "Canva 디자인 피드백",
+      "category": "design",
+      "summary": "정보 위계·배치·가독성·일관성과 접근성을 검토합니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-brand-check",
+      "name": "canva-brand-check",
+      "title": "Canva 브랜드 기준 점검",
+      "category": "design",
+      "summary": "디자인의 색·글꼴·로고·말투가 브랜드 기준에 맞는지 검토합니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-agent-guide",
+      "name": "canva-agent-guide",
+      "title": "Canva 작업 길잡이",
+      "category": "design",
+      "summary": "Canva 제작·편집에 맞는 도구와 작업 순서를 고릅니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-create-flyer",
+      "name": "canva-create-flyer",
+      "title": "Canva 전단지 제작",
+      "category": "design",
+      "summary": "안내 정보를 담은 편집 가능한 한 장 전단지를 만듭니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:create-pet",
+      "name": "create-pet",
+      "title": "ChatGPT 움직이는 펫 제작",
+      "category": "design",
+      "summary": "캐릭터 아이디어나 이미지를 Work 모드 펫으로 만듭니다.",
+      "provider": "Work Pets",
+      "requirements": "Work Pets 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:pets",
+      "name": "pets",
+      "title": "ChatGPT 펫 목록 관리",
+      "category": "design",
+      "summary": "보유한 Work 모드 펫을 조회·선택·다운로드합니다.",
+      "provider": "Work Pets",
+      "requirements": "Work Pets 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:update-pet",
+      "name": "update-pet",
+      "title": "ChatGPT 펫 수정",
+      "category": "design",
+      "summary": "기존 Work 모드 펫의 이름·표현·스프라이트를 수정합니다.",
+      "provider": "Work Pets",
+      "requirements": "Work Pets 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:hatch-pet",
+      "name": "hatch-pet",
+      "title": "Codex 캐릭터 펫 만들기",
+      "category": "design",
+      "summary": "캐릭터 그림을 Codex용 움직이는 펫으로 만들고 검수합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "Codex 호환 펫 형식과 로컬 검수 도구를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-generate-library",
+      "name": "figma-generate-library",
+      "title": "Figma 디자인 시스템",
+      "category": "design",
+      "summary": "디자인 토큰·변수와 재사용 컴포넌트 라이브러리를 만듭니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-use",
+      "name": "figma-use",
+      "title": "Figma 디자인 편집",
+      "category": "design",
+      "summary": "Figma 파일의 요소·레이아웃·스타일을 읽고 수정합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-create-new-file",
+      "name": "figma-create-new-file",
+      "title": "Figma 새 파일 만들기",
+      "category": "design",
+      "summary": "Figma Design·FigJam·Slides 파일을 생성할 때 필요한 절차를 따릅니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-generative-plugins",
+      "name": "figma-generative-plugins",
+      "title": "Figma 생성형 플러그인",
+      "category": "design",
+      "summary": "Figma 안에서 반복 디자인을 생성하는 플러그인을 만듭니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-shaders",
+      "name": "figma-shaders",
+      "title": "Figma 셰이더 효과",
+      "category": "design",
+      "summary": "디자인에 사용할 셰이더 시각 효과를 만들고 수정합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-use-motion",
+      "name": "figma-use-motion",
+      "title": "Figma 애니메이션 설정",
+      "category": "design",
+      "summary": "Figma 노드의 키프레임·타이밍과 모션 스타일을 다룹니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-3d-transforms",
+      "name": "figma-3d-transforms",
+      "title": "Figma 입체·원근 효과",
+      "category": "design",
+      "summary": "디자인에 깊이·기울기·원근과 입체 변환을 적용합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-generate-design",
+      "name": "figma-generate-design",
+      "title": "Figma 화면 디자인",
+      "category": "design",
+      "summary": "앱 화면과 웹 레이아웃을 Figma에서 편집 가능한 디자인으로 만듭니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:magnific-essentials",
+      "name": "magnific-essentials",
+      "title": "Magnific 제작 준비",
+      "category": "design",
+      "summary": "모델·예상 비용·레퍼런스와 출력 조건을 확인합니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:consistent-characters",
+      "name": "consistent-characters",
+      "title": "같은 캐릭터·제품 유지",
+      "category": "design",
+      "summary": "여러 이미지·영상에서 캐릭터·제품·장소의 일관성을 유지합니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:logo-designer",
+      "name": "logo-designer",
+      "title": "로고 디자인",
+      "category": "design",
+      "summary": "SVG로 로고를 만들고 시안을 비교하며 다듬습니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:product-imagery",
+      "name": "product-imagery",
+      "title": "상품 이미지·상세 컷",
+      "category": "design",
+      "summary": "실제 제품 형태를 유지하며 상품 사진과 연출 이미지를 만듭니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:imagegen",
+      "name": "imagegen",
+      "title": "이미지 생성·수정",
+      "category": "design",
+      "summary": "사진·일러스트·목업을 만들고 기존 이미지의 요소를 수정합니다.",
+      "provider": "Codex 기본 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:precise-image-edits",
+      "name": "precise-image-edits",
+      "title": "이미지 특정 부분 수정",
+      "category": "design",
+      "summary": "Magnific으로 물체·색·표정·문구 등 필요한 부분을 수정합니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:한국명함",
+      "name": "한국명함",
+      "title": "한국 인쇄용 명함",
+      "category": "design",
+      "summary": "인쇄 규격과 도련·안전선에 맞춰 명함을 벡터 파일로 만듭니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:sound-and-voice",
+      "name": "sound-and-voice",
+      "title": "내레이션·음악·효과음",
+      "category": "media",
+      "summary": "Magnific으로 목소리·대사·음악과 사운드 효과를 만듭니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:previs-storyboard",
+      "name": "previs-storyboard",
+      "title": "스토리보드·애니매틱",
+      "category": "media",
+      "summary": "대본을 컷 목록과 일관된 스토리보드·시간 흐름으로 만듭니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:localize-video",
+      "name": "localize-video",
+      "title": "영상 번역·더빙·자막",
+      "category": "media",
+      "summary": "Magnific으로 영상의 언어·더빙·입 모양과 자막을 다룹니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:video-finishing",
+      "name": "video-finishing",
+      "title": "영상 화질·색 보정",
+      "category": "media",
+      "summary": "Magnific으로 영상 업스케일·색보정·조명과 마무리 작업을 합니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:cinematic-shots",
+      "name": "cinematic-shots",
+      "title": "영화 같은 장면 제작",
+      "category": "media",
+      "summary": "Magnific으로 주요 장면·B롤·연속 장면과 이미지 기반 영상을 만듭니다.",
+      "provider": "Magnific",
+      "requirements": "Magnific 연결이 필요합니다. 생성 전 예상 비용을 확인하고 비용 발생 시 승인을 받습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:숏폼공장",
+      "name": "숏폼공장",
+      "title": "카드·캐러셀·숏폼 제작",
+      "category": "media",
+      "summary": "정형 카드·캐러셀을 만들거나 상품 영상의 편집 경로를 준비합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:humanizer",
+      "name": "humanizer",
+      "title": "AI 말투 다듬기",
+      "category": "documents",
+      "summary": "내용은 유지하면서 과장된 표현과 어색한 AI 문체를 고칩니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-use-slides",
+      "name": "figma-use-slides",
+      "title": "Figma 발표자료 제작",
+      "category": "documents",
+      "summary": "Figma Slides에서 슬라이드와 발표자 노트를 만들고 수정합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-spec",
+      "name": "figma-spec",
+      "title": "Figma 요구사항 문서",
+      "category": "documents",
+      "summary": "Figma의 기획·요구사항·명세 문서를 읽고 작성·검토합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:pdf",
+      "name": "pdf",
+      "title": "PDF 읽기·제작·검수",
+      "category": "documents",
+      "summary": "PDF 내용을 읽고 문서·양식을 만들며 출력 레이아웃을 검증합니다.",
+      "provider": "PDF 런타임",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:documents",
+      "name": "documents",
+      "title": "Word·문서 제작",
+      "category": "documents",
+      "summary": "문서를 작성·편집하고 수정 표시와 최종 레이아웃을 확인합니다.",
+      "provider": "문서 런타임",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:계약서검토",
+      "name": "계약서검토",
+      "title": "계약서 위험 조항 검토",
+      "category": "documents",
+      "summary": "계약서의 불리한 조건·누락 조항과 수정안을 검토합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:google-drive-comments",
+      "name": "google-drive-comments",
+      "title": "구글 문서 검토 의견",
+      "category": "documents",
+      "summary": "Docs·Sheets·Slides 파일에 위치가 분명한 댓글을 달고 관리합니다.",
+      "provider": "Google Drive",
+      "requirements": "Google Drive 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:google-docs",
+      "name": "google-docs",
+      "title": "구글 문서 작성·편집",
+      "category": "documents",
+      "summary": "연결된 Google Docs 문서를 만들고 수정합니다.",
+      "provider": "Google Drive",
+      "requirements": "Google Drive 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:google-slides",
+      "name": "google-slides",
+      "title": "구글 발표자료 제작",
+      "category": "documents",
+      "summary": "기존 템플릿과 참고 자료의 기준에 맞춰 슬라이드를 만듭니다.",
+      "provider": "Google Drive",
+      "requirements": "Google Drive 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:google-sheets",
+      "name": "google-sheets",
+      "title": "구글시트 분석·편집",
+      "category": "documents",
+      "summary": "표·수식·차트와 공동 작업용 데이터를 다룹니다.",
+      "provider": "Google Drive",
+      "requirements": "Google Drive 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:write-like-me",
+      "name": "write-like-me",
+      "title": "내 말투로 글쓰기",
+      "category": "documents",
+      "summary": "문서·메일·제안서와 메시지를 사용자의 문체에 맞춰 작성합니다.",
+      "provider": "글쓰기",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-simple-dark-mode",
+      "name": "artifact-template-simple-dark-mode",
+      "title": "다크 발표 템플릿",
+      "category": "documents",
+      "summary": "어두운 배경의 간결한 발표자료를 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-design-report",
+      "name": "artifact-template-design-report",
+      "title": "디자인 보고서 템플릿",
+      "category": "documents",
+      "summary": "요약·발견 사항·디자인 판단을 담은 보고서를 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-simple-light-mode",
+      "name": "artifact-template-simple-light-mode",
+      "title": "라이트 발표 템플릿",
+      "category": "documents",
+      "summary": "밝은 배경의 간결한 발표자료를 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:Presentations",
+      "name": "Presentations",
+      "title": "발표자료 만들기",
+      "category": "documents",
+      "summary": "요청 형식과 템플릿에 맞춰 발표자료를 작성·편집합니다.",
+      "provider": "발표 런타임",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-legal-memorandum",
+      "name": "artifact-template-legal-memorandum",
+      "title": "법률 검토 메모 템플릿",
+      "category": "documents",
+      "summary": "쟁점·요약 답변·분석을 법률 검토 문서로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-business-review",
+      "name": "artifact-template-business-review",
+      "title": "사업 성과 발표 템플릿",
+      "category": "documents",
+      "summary": "실적·핵심 지표와 사업 현황을 발표자료로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-analytics-dashboard",
+      "name": "artifact-template-analytics-dashboard",
+      "title": "성과 분석 대시보드 템플릿",
+      "category": "documents",
+      "summary": "유입·참여·유지 성과를 보는 스프레드시트를 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-system-design",
+      "name": "artifact-template-system-design",
+      "title": "시스템 설계 문서 템플릿",
+      "category": "documents",
+      "summary": "구조·요구사항·구성요소와 설계 판단을 문서화합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-experiment-analysis",
+      "name": "artifact-template-experiment-analysis",
+      "title": "실험 분석 보고서 템플릿",
+      "category": "documents",
+      "summary": "가설·실험 방식·결과와 해석을 문서로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-minimal-letterhead",
+      "name": "artifact-template-minimal-letterhead",
+      "title": "업무 서신 템플릿",
+      "category": "documents",
+      "summary": "발신 정보와 본문을 담은 업무 편지를 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:excel-live-control",
+      "name": "excel-live-control",
+      "title": "열려 있는 Excel 편집",
+      "category": "documents",
+      "summary": "연결된 Excel 세션의 표·수식과 데이터를 직접 다룹니다.",
+      "provider": "표 런타임",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-operating-review",
+      "name": "artifact-template-operating-review",
+      "title": "운영 점검 발표 템플릿",
+      "category": "documents",
+      "summary": "주간 운영 지표·문제와 후속 작업을 발표자료로 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-financial-budget",
+      "name": "artifact-template-financial-budget",
+      "title": "재무 예산 템플릿",
+      "category": "documents",
+      "summary": "실적·예산·예측 시나리오를 스프레드시트로 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-three-statement-forecast",
+      "name": "artifact-template-three-statement-forecast",
+      "title": "재무제표 예측 템플릿",
+      "category": "documents",
+      "summary": "손익·재무상태·현금흐름 예측을 연결한 표를 만듭니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-strategy-memorandum",
+      "name": "artifact-template-strategy-memorandum",
+      "title": "전략 메모 템플릿",
+      "category": "documents",
+      "summary": "상황·선택지·근거와 추천 방향을 문서로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-investment-committee-memo",
+      "name": "artifact-template-investment-committee-memo",
+      "title": "투자 검토 메모 템플릿",
+      "category": "documents",
+      "summary": "투자 판단에 필요한 근거와 검토 내용을 문서화합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-team-alignment",
+      "name": "artifact-template-team-alignment",
+      "title": "팀 방향 정리 발표 템플릿",
+      "category": "documents",
+      "summary": "팀의 현재 맥락·우선순위·계획을 발표자료로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:Spreadsheets",
+      "name": "Spreadsheets",
+      "title": "표·수식·차트 만들기",
+      "category": "documents",
+      "summary": "스프레드시트 데이터를 편집·분석하고 수식과 차트를 구성합니다.",
+      "provider": "표 런타임",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-project-kickoff",
+      "name": "artifact-template-project-kickoff",
+      "title": "프로젝트 킥오프 템플릿",
+      "category": "documents",
+      "summary": "목표·범위·역할·일정을 시작 발표자료로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:hwpx-safe",
+      "name": "hwpx-safe",
+      "title": "한글 문서 양식 보존",
+      "category": "documents",
+      "summary": "HWP·HWPX 문서를 기존 양식에 맞춰 편집하고 검증합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-use-figjam",
+      "name": "figma-use-figjam",
+      "title": "FigJam 보드 정리",
+      "category": "knowledge",
+      "summary": "FigJam에 아이디어·흐름·이미지와 도형을 배치합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-generate-diagram",
+      "name": "figma-generate-diagram",
+      "title": "Figma 구조도·다이어그램",
+      "category": "knowledge",
+      "summary": "시스템이나 업무 흐름을 설명하는 다이어그램을 만듭니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-build-my-engineering-wiki",
+      "name": "notion-build-my-engineering-wiki",
+      "title": "Notion 기술 위키",
+      "category": "knowledge",
+      "summary": "기술 문서와 프로젝트 맥락을 찾기 쉬운 위키로 정리합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-research-documentation",
+      "name": "notion-research-documentation",
+      "title": "Notion 자료 조사",
+      "category": "knowledge",
+      "summary": "연결된 Notion 자료를 찾아 출처가 있는 조사 보고로 정리합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-setup",
+      "name": "notion-setup",
+      "title": "Notion 작업 맥락 설정",
+      "category": "knowledge",
+      "summary": "선호·업무 자료·이어하기 맥락을 찾을 수 있게 정리합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-knowledge-capture",
+      "name": "notion-knowledge-capture",
+      "title": "Notion 지식 저장",
+      "category": "knowledge",
+      "summary": "대화와 메모를 위키·사용법·FAQ·결정 기록으로 남깁니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-create-my-team-handbook",
+      "name": "notion-create-my-team-handbook",
+      "title": "Notion 팀 핸드북",
+      "category": "knowledge",
+      "summary": "흩어진 업무 방식과 절차를 팀 안내서로 만듭니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-organize-my-semester",
+      "name": "notion-organize-my-semester",
+      "title": "Notion 학기·과제 정리",
+      "category": "knowledge",
+      "summary": "수업 노트·과제와 마감 일정을 정리합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:devday-guide",
+      "name": "devday-guide",
+      "title": "OpenAI DevDay 안내",
+      "category": "knowledge",
+      "summary": "행사 일정·세션·참석 계획과 관련 자료를 찾습니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:maintain-space",
+      "name": "maintain-space",
+      "title": "Pages 지식 최신화",
+      "category": "knowledge",
+      "summary": "새 근거를 기존 ChatGPT Pages·Space의 내용에 반영합니다.",
+      "provider": "ChatGPT Pages",
+      "requirements": "ChatGPT Pages 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:write-page",
+      "name": "write-page",
+      "title": "Pages 페이지 작성",
+      "category": "knowledge",
+      "summary": "요청한 내용을 ChatGPT Page·Space에 저장하고 수정합니다.",
+      "provider": "ChatGPT Pages",
+      "requirements": "ChatGPT Pages 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:organize-space",
+      "name": "organize-space",
+      "title": "Pages·Space 구조 정리",
+      "category": "knowledge",
+      "summary": "기존 페이지와 공간의 정보 구조를 정리합니다.",
+      "provider": "ChatGPT Pages",
+      "requirements": "ChatGPT Pages 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:visualize",
+      "name": "visualize",
+      "title": "대화 속 인터랙티브 시각화",
+      "category": "knowledge",
+      "summary": "설명·비교·계획을 직접 조작할 수 있는 시각화로 보여줍니다.",
+      "provider": "시각화",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-bulk-create",
+      "name": "canva-bulk-create",
+      "title": "Canva 디자인 대량 생성",
+      "category": "automation",
+      "summary": "표의 각 행을 템플릿에 넣어 여러 디자인을 한 번에 만듭니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-autofill",
+      "name": "canva-autofill",
+      "title": "Canva 템플릿 자동 채우기",
+      "category": "automation",
+      "summary": "정해진 템플릿의 텍스트·이미지 필드에 자료를 넣습니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-weave-workflows",
+      "name": "figma-weave-workflows",
+      "title": "Figma AI 제작 흐름",
+      "category": "automation",
+      "summary": "Figma Weave의 노드와 연결로 AI 제작 파이프라인을 구성합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-database-designer",
+      "name": "notion-database-designer",
+      "title": "Notion 업무 데이터베이스",
+      "category": "automation",
+      "summary": "요청·콘텐츠·팀 업무에 맞는 필드와 보기 방식을 설계합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-weekly-project-digest",
+      "name": "notion-weekly-project-digest",
+      "title": "Notion 주간 업무 정리",
+      "category": "automation",
+      "summary": "두 기간의 작업·결정·막힌 일을 비교해 주간 요약을 만듭니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-set-up-my-project",
+      "name": "notion-set-up-my-project",
+      "title": "Notion 프로젝트 시작",
+      "category": "automation",
+      "summary": "프로젝트 홈·작업·문서와 회의 기록의 시작점을 구성합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-meeting-prep",
+      "name": "notion-meeting-prep",
+      "title": "Notion 회의 준비",
+      "category": "automation",
+      "summary": "기존 자료에서 회의 안건·사전 읽기·결정할 내용을 준비합니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:manage-schedules",
+      "name": "manage-schedules",
+      "title": "Space 반복 작업 관리",
+      "category": "automation",
+      "summary": "Space 페이지에 맞는 정기 작업을 확인하고 관리합니다.",
+      "provider": "ChatGPT Pages",
+      "requirements": "ChatGPT Pages 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:google-drive",
+      "name": "google-drive",
+      "title": "구글드라이브 파일 정리",
+      "category": "automation",
+      "summary": "파일 검색·정리·공유·내보내기와 변경 기록을 다룹니다.",
+      "provider": "Google Drive",
+      "requirements": "Google Drive 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:lark-chat-automation",
+      "name": "lark-chat-automation",
+      "title": "라크 채팅 업무자동화",
+      "category": "automation",
+      "summary": "채팅으로 들어온 요청을 일정·기록 등 후속 업무에 연결합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:qnbang-workflow",
+      "name": "qnbang-workflow",
+      "title": "업무 이어하기·인계",
+      "category": "automation",
+      "summary": "기존 프로젝트 파일과 작업 기록을 연결해 업무를 시작하고 마무리합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-operating-calendar",
+      "name": "artifact-template-operating-calendar",
+      "title": "운영 캘린더 템플릿",
+      "category": "automation",
+      "summary": "연간·월간 운영 일정과 주요 마일스톤을 표로 정리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:automation-experiment",
+      "name": "automation-experiment",
+      "title": "자동화 실험 기록",
+      "category": "automation",
+      "summary": "새 자동화 실험의 시작·결과·검증을 작업 기록과 콘텐츠로 정리합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo-loop",
+      "name": "paseo-loop",
+      "title": "조건 충족까지 반복 작업",
+      "category": "automation",
+      "summary": "Paseo에서 종료 조건을 정하고 반복 작업을 운영합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:artifact-template-project-tracker",
+      "name": "artifact-template-project-tracker",
+      "title": "프로젝트 추적표 템플릿",
+      "category": "automation",
+      "summary": "작업·담당·상태·우선순위와 마감 일정을 표로 관리합니다.",
+      "provider": "문서 템플릿",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-design-to-code",
+      "name": "figma-design-to-code",
+      "title": "Figma 디자인 구현",
+      "category": "web",
+      "summary": "Figma 화면의 맥락과 디자인을 읽어 실제 UI 코드로 구현합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-implement-motion",
+      "name": "figma-implement-motion",
+      "title": "Figma 움직임 구현",
+      "category": "web",
+      "summary": "Figma에 정의한 모션을 웹·앱 코드로 구현합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-code-connect",
+      "name": "figma-code-connect",
+      "title": "Figma 컴포넌트·코드 연결",
+      "category": "web",
+      "summary": "디자인 컴포넌트와 구현 코드의 연결 정보를 만듭니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:sites-remix",
+      "name": "sites-remix",
+      "title": "기존 사이트 리믹스",
+      "category": "web",
+      "summary": "선택한 Sites 웹사이트를 새 사이트로 복제해 수정합니다.",
+      "provider": "Sites",
+      "requirements": "Sites 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:baepogak",
+      "name": "baepogak",
+      "title": "웹 배포 전 함정 점검",
+      "category": "web",
+      "summary": "백업·권한·로그·시간대·검색 노출 등 배포 시 빠뜨릴 조건을 점검합니다.",
+      "provider": "배포각",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:sites",
+      "name": "sites",
+      "title": "웹사이트 제작·배포",
+      "category": "web",
+      "summary": "랜딩·대시보드·포트폴리오 등 웹사이트를 만들고 수정·배포합니다.",
+      "provider": "Sites",
+      "requirements": "Sites 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-code-workflows",
+      "name": "figma-code-workflows",
+      "title": "코드와 Figma 왕복",
+      "category": "web",
+      "summary": "로컬 웹 코드·GitHub와 편집 가능한 Figma 디자인을 연결합니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:qnbang-design",
+      "name": "qnbang-design",
+      "title": "큐앤뱅 웹 디자인 기준",
+      "category": "web",
+      "summary": "한글 가독성·색·여백과 컴포넌트 기준을 웹 화면에 적용합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:android-cli",
+      "name": "android-cli",
+      "title": "Android 개발 시작",
+      "category": "mobile",
+      "summary": "Android CLI로 프로젝트를 만들고 개발 환경을 다룹니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:camerax",
+      "name": "camerax",
+      "title": "Android 카메라 구현",
+      "category": "mobile",
+      "summary": "CameraX를 이용해 사진·영상 촬영 기능을 구현합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-examples",
+      "name": "expo-examples",
+      "title": "Expo 공식 예제 찾기",
+      "category": "mobile",
+      "summary": "인증·결제·지도 등 구현하려는 기능에 맞는 Expo 공식 예제를 찾습니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-upgrade",
+      "name": "expo-upgrade",
+      "title": "Expo 버전 올리기",
+      "category": "mobile",
+      "summary": "Expo SDK를 업그레이드하고 의존성 문제를 해결합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-overview",
+      "name": "expo-overview",
+      "title": "Expo 작업 길잡이",
+      "category": "mobile",
+      "summary": "Expo·EAS 작업에 필요한 순서와 세부 스킬을 고릅니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:figma-swiftui",
+      "name": "figma-swiftui",
+      "title": "SwiftUI·Figma 변환",
+      "category": "mobile",
+      "summary": "iOS 화면의 SwiftUI 코드와 Figma 디자인을 서로 옮깁니다.",
+      "provider": "Figma",
+      "requirements": "Figma 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-ui",
+      "name": "expo-ui",
+      "title": "iOS·Android 기본 UI",
+      "category": "mobile",
+      "summary": "SwiftUI와 Jetpack Compose 기반의 네이티브 컨트롤을 사용합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-dev-client",
+      "name": "expo-dev-client",
+      "title": "개발용 앱 배포",
+      "category": "mobile",
+      "summary": "Expo 개발 클라이언트를 만들고 기기나 TestFlight에 배포합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-module",
+      "name": "expo-module",
+      "title": "네이티브 모듈 만들기",
+      "category": "mobile",
+      "summary": "Swift·Kotlin 기능을 Expo 앱에서 쓸 수 있게 연결합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-project-structure",
+      "name": "expo-project-structure",
+      "title": "새 앱 폴더 구조",
+      "category": "mobile",
+      "summary": "새 Expo 프로젝트의 파일 배치와 폴더 구조를 정합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:classroom-android-usb",
+      "name": "classroom-android-usb",
+      "title": "수업용 안드로이드폰 연결",
+      "category": "mobile",
+      "summary": "USB로 연결한 Android 기기에서 앱을 실행하고 연결 문제를 진단합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:classroom-android-support",
+      "name": "classroom-android-support",
+      "title": "수업용 앱 진단·수정",
+      "category": "mobile",
+      "summary": "수강생 앱을 실행하고 오류를 재현해 수정·검증합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-sqlite",
+      "name": "expo-sqlite",
+      "title": "앱 내부 데이터 저장",
+      "category": "mobile",
+      "summary": "Expo 앱에 SQLite 저장·조회·마이그레이션을 구현합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-data-fetching",
+      "name": "expo-data-fetching",
+      "title": "앱 데이터 불러오기",
+      "category": "mobile",
+      "summary": "Expo의 API 요청·로딩·오류·캐시와 오프라인 처리를 구현합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-design-system",
+      "name": "expo-design-system",
+      "title": "앱 디자인 시스템",
+      "category": "mobile",
+      "summary": "Expo 앱의 색·간격·글꼴과 재사용 컴포넌트 기준을 만듭니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:anr-audit-and-fix",
+      "name": "anr-audit-and-fix",
+      "title": "앱 멈춤 원인 찾기",
+      "category": "mobile",
+      "summary": "Android 앱의 응답 없음 현상을 진단하고 멈춤 위험을 수정합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-dom",
+      "name": "expo-dom",
+      "title": "앱 안에서 웹 코드 사용",
+      "category": "mobile",
+      "summary": "Expo 앱 안에 웹 화면을 넣고 웹 코드를 단계적으로 옮깁니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-animation",
+      "name": "expo-animation",
+      "title": "앱 애니메이션",
+      "category": "mobile",
+      "summary": "Expo 앱에서 움직임의 방식과 타이밍을 설계하고 구현합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-router",
+      "name": "expo-router",
+      "title": "앱 화면 이동",
+      "category": "mobile",
+      "summary": "Expo Router로 화면 이동·탭·모달과 경로를 구성합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-web-to-native",
+      "name": "expo-web-to-native",
+      "title": "웹을 모바일 앱으로",
+      "category": "mobile",
+      "summary": "React 웹사이트를 Expo 기반 iOS·Android 앱으로 옮깁니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:expo-native-ui",
+      "name": "expo-native-ui",
+      "title": "자연스러운 앱 화면",
+      "category": "mobile",
+      "summary": "Expo에서 플랫폼에 어울리는 화면·컨트롤·효과를 만듭니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "title": "PostgreSQL 설계·성능",
+      "category": "backend",
+      "summary": "데이터베이스 구조·쿼리·권한을 PostgreSQL 기준으로 검토합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:supabase",
+      "name": "supabase",
+      "title": "Supabase 개발",
+      "category": "backend",
+      "summary": "데이터베이스·인증·저장소·실시간 기능을 Supabase로 구현합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:classroom-backend-patterns",
+      "name": "classroom-backend-patterns",
+      "title": "수업용 앱 백엔드 패턴",
+      "category": "backend",
+      "summary": "앱의 저장·예약·투표·계정 권한과 오프라인 동기화를 구현합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:android-permissions-security",
+      "name": "android-permissions-security",
+      "title": "Android 권한 점검",
+      "category": "security",
+      "summary": "앱 권한과 구성요소 공개 설정, 앱 사이 통신을 점검합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:android-intent-security",
+      "name": "android-intent-security",
+      "title": "Android 인텐트 보안",
+      "category": "security",
+      "summary": "앱 화면과 구성요소 사이의 인텐트 전달에서 보안 문제를 점검합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:codex-security-cloud",
+      "name": "codex-security-cloud",
+      "title": "Codex 보안 검사 운영",
+      "category": "security",
+      "summary": "Daybreak 저장소 보안 검사를 설정하고 결과를 살펴봅니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:attack-path-analysis",
+      "name": "attack-path-analysis",
+      "title": "공격 경로 분석",
+      "category": "security",
+      "summary": "보안 발견 사항의 입력 지점부터 위험 동작까지 경로를 추적합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:local-security-diff-scan",
+      "name": "local-security-diff-scan",
+      "title": "로컬 변경분 검사 내부 단계",
+      "category": "security",
+      "summary": "호스트가 배정한 Daybreak 로컬 변경분 검사 단계에서 사용합니다.",
+      "provider": "Codex Security",
+      "requirements": "Daybreak 호스트가 배정한 내부 검사 단계용입니다. 일반 작업에서 직접 실행하지 않습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:local-deep-security-scan",
+      "name": "local-deep-security-scan",
+      "title": "로컬 심층 검사 내부 단계",
+      "category": "security",
+      "summary": "호스트가 배정한 Daybreak 로컬 심층 검사 단계에서 사용합니다.",
+      "provider": "Codex Security",
+      "requirements": "Daybreak 호스트가 배정한 내부 검사 단계용입니다. 일반 작업에서 직접 실행하지 않습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:local-security-scan",
+      "name": "local-security-scan",
+      "title": "로컬 표준 검사 내부 단계",
+      "category": "security",
+      "summary": "호스트가 배정한 Daybreak 로컬 표준 검사 단계에서 사용합니다.",
+      "provider": "Codex Security",
+      "requirements": "Daybreak 호스트가 배정한 내부 검사 단계용입니다. 일반 작업에서 직접 실행하지 않습니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:security-diff-scan",
+      "name": "security-diff-scan",
+      "title": "변경 코드 보안 검사",
+      "category": "security",
+      "summary": "PR·커밋·작업 변경분의 보안 취약점을 검사합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:propose-security-hardening",
+      "name": "propose-security-hardening",
+      "title": "보안 강화안 제안",
+      "category": "security",
+      "summary": "확인한 보안 맥락을 바탕으로 방어 개선안을 제안합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:publish-findings",
+      "name": "publish-findings",
+      "title": "보안 발견 사항 정리·게시",
+      "category": "security",
+      "summary": "보안 발견 사항을 검토 가능한 보고·공유 형태로 정리합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:track-findings",
+      "name": "track-findings",
+      "title": "보안 발견 사항 추적",
+      "category": "security",
+      "summary": "검증한 발견 사항을 이슈와 후속 작업으로 관리합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:verify-fix",
+      "name": "verify-fix",
+      "title": "보안 수정 효과 검증",
+      "category": "security",
+      "summary": "특정 취약점에 대한 수정이 문제를 해결했는지 검증합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:triage-finding",
+      "name": "triage-finding",
+      "title": "보안 알림 검토·분류",
+      "category": "security",
+      "summary": "받은 보안 알림의 맥락과 코드 근거를 확인합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:finding-discovery",
+      "name": "finding-discovery",
+      "title": "보안 취약점 후보 찾기",
+      "category": "security",
+      "summary": "보안 검사 단계에서 취약점 후보를 찾아 근거를 모읍니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:assess-patch-risk",
+      "name": "assess-patch-risk",
+      "title": "보안 패치 위험도 평가",
+      "category": "security",
+      "summary": "패치의 영향 범위·회귀 위험과 자동 병합 조건을 검토합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:check-skills",
+      "name": "check-skills",
+      "title": "스킬 설치 전 보안 점검",
+      "category": "security",
+      "summary": "스킬의 지침·스크립트·권한과 외부 통신을 검토합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:deep-security-scan",
+      "name": "deep-security-scan",
+      "title": "심층 보안 검사",
+      "category": "security",
+      "summary": "범위를 정해 여러 차례 보안 검사를 진행합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:threat-model-visualize",
+      "name": "threat-model-visualize",
+      "title": "위협 경로 시각화",
+      "category": "security",
+      "summary": "기존 위협 모델을 구조와 공격 경로를 살펴보는 화면으로 만듭니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:threat-model",
+      "name": "threat-model",
+      "title": "위협 모델 만들기",
+      "category": "security",
+      "summary": "시스템의 자산·신뢰 경계·위협과 방어를 정리합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:resolve-dependency-alert",
+      "name": "resolve-dependency-alert",
+      "title": "의존성 취약점 알림 해결",
+      "category": "security",
+      "summary": "취약한 패키지의 유입 경로와 업그레이드 가능성을 확인합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:define-security-policy",
+      "name": "define-security-policy",
+      "title": "저장소 보안 정책",
+      "category": "security",
+      "summary": "검사 범위와 보안 검토 기준을 SECURITY.md로 정리합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:security-scan",
+      "name": "security-scan",
+      "title": "저장소 표준 보안 검사",
+      "category": "security",
+      "summary": "저장소나 정해진 경로의 보안 취약점을 한 차례 검사합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:vulnerability-writeup",
+      "name": "vulnerability-writeup",
+      "title": "취약점 보고서 작성",
+      "category": "security",
+      "summary": "재현 정보와 근거를 담은 독립적인 취약점 보고서를 만듭니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:validation",
+      "name": "validation",
+      "title": "취약점 후보 검증",
+      "category": "security",
+      "summary": "보안 검사 단계에서 후보가 실제 문제인지 근거를 확인합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:security-best-practices",
+      "name": "security-best-practices",
+      "title": "코드 보안 모범 사례",
+      "category": "security",
+      "summary": "요청한 언어와 프레임워크에 맞춰 보안 구현을 검토합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:cloud-findings",
+      "name": "cloud-findings",
+      "title": "클라우드 보안 결과 조회",
+      "category": "security",
+      "summary": "기존 보안 발견 사항·보고서와 스캔 상태를 조회합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:fix-finding",
+      "name": "fix-finding",
+      "title": "확인된 취약점 수정",
+      "category": "security",
+      "summary": "검증된 보안 문제의 수정과 확인 작업을 진행합니다.",
+      "provider": "Codex Security",
+      "requirements": "Codex Security 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:testing-setup",
+      "name": "testing-setup",
+      "title": "Android 테스트 환경",
+      "category": "development",
+      "summary": "Android 앱의 단위·화면·스크린샷 테스트 환경을 구성합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:canva-cli",
+      "name": "canva-cli",
+      "title": "Canva API·CLI 작업",
+      "category": "development",
+      "summary": "로컬 파일과 스크립트로 Canva 디자인·폴더 API를 다룹니다.",
+      "provider": "Canva",
+      "requirements": "Canva 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:gh-fix-ci",
+      "name": "gh-fix-ci",
+      "title": "GitHub 검사 실패 고치기",
+      "category": "development",
+      "summary": "GitHub Actions 로그를 읽고 실패 원인을 수정합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:hide-mission",
+      "name": "hide-mission",
+      "title": "Hide 에이전트 작업 지휘",
+      "category": "development",
+      "summary": "Hide 안에서 여러 단계의 에이전트 작업과 검토를 진행합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:hide-issue",
+      "name": "hide-issue",
+      "title": "Hide 오류 제보",
+      "category": "development",
+      "summary": "Hide 자체 오류의 재현 정보와 로그를 모아 이슈를 준비합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:hide",
+      "name": "hide",
+      "title": "Hide 작업공간 사용",
+      "category": "development",
+      "summary": "Hide가 관리하는 작업공간에서 에이전트·탭·화면을 다룹니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:notion-spec-to-implementation",
+      "name": "notion-spec-to-implementation",
+      "title": "Notion 기획을 실행 계획으로",
+      "category": "development",
+      "summary": "요구사항에서 구현 계획·작업과 근거 기록을 만듭니다.",
+      "provider": "Notion",
+      "requirements": "Notion 계정·도구 연결이 필요할 수 있습니다. 필요한 권한과 요금 조건은 실행 전에 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo-help",
+      "name": "paseo-help",
+      "title": "Paseo 사용·문제 해결",
+      "category": "development",
+      "summary": "Paseo 설정·연결·작업공간·로그 문제를 확인합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo",
+      "name": "paseo",
+      "title": "Paseo 작업 관리",
+      "category": "development",
+      "summary": "Paseo의 프로젝트·작업공간·에이전트와 실행 설정을 다룹니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo-plugin",
+      "name": "paseo-plugin",
+      "title": "Paseo 플러그인 개발",
+      "category": "development",
+      "summary": "로컬 Paseo 플러그인을 만들고 수정·활성화·진단합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ponytail",
+      "name": "ponytail",
+      "title": "가장 단순한 구현 찾기",
+      "category": "development",
+      "summary": "필요한 결과를 내는 가장 작은 구현을 검토합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ponytail-review",
+      "name": "ponytail-review",
+      "title": "과한 설계 코드 리뷰",
+      "category": "development",
+      "summary": "변경 코드에서 불필요한 추상화·의존성과 중복 구현을 찾습니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo-advisor",
+      "name": "paseo-advisor",
+      "title": "다른 에이전트의 의견",
+      "category": "development",
+      "summary": "Paseo에서 별도 에이전트에게 현재 작업의 두 번째 의견을 구합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ponytail-help",
+      "name": "ponytail-help",
+      "title": "단순화 스킬 사용법",
+      "category": "development",
+      "summary": "ponytail 스킬의 모드와 사용 명령을 살펴봅니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ponytail-gain",
+      "name": "ponytail-gain",
+      "title": "단순화 효과 확인",
+      "category": "development",
+      "summary": "코드 단순화로 바뀐 크기·비용·속도 지표를 확인합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ponytail-debt",
+      "name": "ponytail-debt",
+      "title": "미뤄둔 코드 정리",
+      "category": "development",
+      "summary": "코드에 남긴 ponytail 메모를 모아 기술 부채를 정리합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo-handoff",
+      "name": "paseo-handoff",
+      "title": "에이전트 작업 인계",
+      "category": "development",
+      "summary": "진행 중인 작업과 필요한 맥락을 다른 에이전트에게 넘깁니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:paseo-committee",
+      "name": "paseo-committee",
+      "title": "원인 분석·계획 검토",
+      "category": "development",
+      "summary": "Paseo에서 에이전트 둘이 원인을 분석하고 해결 계획을 검토합니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "해당 전용 작업 환경에서 사용합니다. 일반 Codex 채팅에서 바로 실행되는 기능은 아닙니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:playwright",
+      "name": "playwright",
+      "title": "웹사이트 동작 확인",
+      "category": "development",
+      "summary": "브라우저로 화면 이동·입력·클릭을 재현하고 웹 동작을 검증합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:review-agent",
+      "name": "review-agent",
+      "title": "코드 변경 검토",
+      "category": "development",
+      "summary": "변경한 코드에서 실제 오류와 수정할 문제를 읽기 전용으로 검토합니다.",
+      "provider": "Codex 기본 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:cloud-desktop",
+      "name": "cloud-desktop",
+      "title": "클라우드 브라우저·화면 확인",
+      "category": "development",
+      "summary": "공유 클라우드 환경에서 앱 화면과 사용자 흐름을 확인합니다.",
+      "provider": "클라우드 환경",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:cloud-environment-runtime",
+      "name": "cloud-environment-runtime",
+      "title": "클라우드 실행환경 문제 해결",
+      "category": "development",
+      "summary": "클라우드의 저장소·네트워크·SSH·미리보기 문제를 진단합니다.",
+      "provider": "클라우드 환경",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:ponytail-audit",
+      "name": "ponytail-audit",
+      "title": "프로젝트 복잡도 점검",
+      "category": "development",
+      "summary": "저장소 전체에서 삭제·단순화할 코드를 찾습니다.",
+      "provider": "공용 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:agents",
+      "name": "agents",
+      "title": "AI 에이전트 앱 만들기",
+      "category": "skills",
+      "summary": "Agents API·SDK로 도구·세션·에이전트 연결을 구현합니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:openai-computer-use",
+      "name": "openai-computer-use",
+      "title": "AI 컴퓨터 사용 앱",
+      "category": "skills",
+      "summary": "브라우저·컴퓨터 도구를 사용하는 OpenAI 기반 앱을 구현합니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:openai-docs",
+      "name": "openai-docs",
+      "title": "Codex·OpenAI 사용법",
+      "category": "skills",
+      "summary": "Codex와 OpenAI 제품을 처음 사용할 때 공식 안내를 확인합니다.",
+      "provider": "Codex 기본 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:openai-api-troubleshooting",
+      "name": "openai-api-troubleshooting",
+      "title": "OpenAI API 오류 진단",
+      "category": "skills",
+      "summary": "API 요청 실패의 원인과 다음 확인 단계를 정리합니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:openai-api-migration",
+      "name": "openai-api-migration",
+      "title": "OpenAI API 이전",
+      "category": "skills",
+      "summary": "기존 AI 연동을 현재 API·모델로 옮기고 동작을 확인합니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:openai-platform-api-key",
+      "name": "openai-platform-api-key",
+      "title": "OpenAI API 키 연결",
+      "category": "skills",
+      "summary": "AI 앱에 필요한 API 키의 발급·연결 경로를 확인합니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:setup",
+      "name": "setup",
+      "title": "OpenAI 개발 시작 설정",
+      "category": "skills",
+      "summary": "API 접근과 첫 요청을 확인하는 초기 설정을 진행합니다.",
+      "provider": "OpenAI Developers",
+      "requirements": "API·개발 환경이 필요할 수 있습니다. 비용이 발생하는 호출은 사전 확인과 승인을 거칩니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:skill-installer",
+      "name": "skill-installer",
+      "title": "공개 스킬 설치",
+      "category": "skills",
+      "summary": "공개 목록이나 GitHub 저장소에서 원하는 Codex 스킬을 설치합니다.",
+      "provider": "Codex 기본 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:skill-creator",
+      "name": "skill-creator",
+      "title": "나만의 스킬 만들기",
+      "category": "skills",
+      "summary": "반복하는 작업 방식을 Codex가 다시 사용할 스킬로 정리합니다.",
+      "provider": "Codex 기본 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:template-creator",
+      "name": "template-creator",
+      "title": "내 템플릿을 스킬로",
+      "category": "skills",
+      "summary": "자주 쓰는 문서·표·발표 형식을 재사용 가능한 템플릿 스킬로 만듭니다.",
+      "provider": "템플릿 제작",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:image-skill-library",
+      "name": "image-skill-library",
+      "title": "스킬 라이브러리 관리",
+      "category": "skills",
+      "summary": "공개 이미지 제작법을 예시로 고르고 라이브러리를 갱신합니다.",
+      "provider": "Codex 개인 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:create-statusline",
+      "name": "create-statusline",
+      "title": "터미널 상태표시줄 꾸미기",
+      "category": "skills",
+      "summary": "Codex CLI 하단에 작업 상태와 필요한 정보를 표시합니다.",
+      "provider": "Codex 기본 스킬",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    },
+    {
+      "id": "installed:plugin-management",
+      "name": "plugin-management",
+      "title": "플러그인 연결·관리",
+      "category": "skills",
+      "summary": "필요한 플러그인을 찾고 권한·연결과 설치 상태를 다룹니다.",
+      "provider": "플러그인 관리",
+      "requirements": "실행할 때 현재 Codex 도구·런타임·권한과 필요한 자료를 확인합니다.",
+      "source": "installed"
+    }
+  ]
+}
